@@ -1,0 +1,9 @@
+.git
+.vercel
+dist
+node_modules
+scripts
+README.md
+.env*
+**/desktop.ini
+**/Thumbs.db

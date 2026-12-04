@@ -1,0 +1,59 @@
+{
+  "origin": "https://ciap-3-anos-dia2-2026.vercel.app",
+  "repository": "https://github.com/yandiamantinoBr/ciap-3-anos-dia2-2026",
+  "releaseTag": "dia2-2026-v1",
+  "title": "3 Anos do CIAP · Dia 2",
+  "headline": ["3 anos", "do CIAP"],
+  "focus": "III Encontro Nacional · Dia 2",
+  "description": "Reportagem audiovisual e fotográfica do segundo dia do III Encontro Nacional do CIAP/UFG no Colabora+, em Goiânia, em 2 de dezembro de 2026.",
+  "heroStory": "A programação pública do III Encontro Nacional reuniu pesquisadores, gestores e parceiros para discutir inovação e inteligência artificial em políticas públicas.",
+  "heroDate": "2 de dezembro de 2026",
+  "heroDateIso": "2026-12-02",
+  "heroPlace": "Colabora+ · Goiânia, GO",
+  "photosIntro": "Da abertura às mesas de debate, veja a seleção fotográfica e baixe os registros em alta resolução.",
+  "videoIntro": "Assista às peças da cobertura. Cada vídeo pode ser baixado na horizontal ou na vertical, com ou sem legendas gravadas na imagem.",
+  "logos": {
+    "ciap": "/assets/marcas/ciap-cor.svg",
+    "ufg": "/assets/marcas/ufg-cor.png",
+    "ciapDark": "/assets/marcas/ciap-branca.svg",
+    "ufgDark": "/assets/marcas/ufg-branca.png"
+  },
+  "related": [
+    { "title": "3 Anos do CIAP · Dia 1", "date": "1º de dezembro de 2026", "description": "Planejamento, apresentação das frentes do Centro e encontro com a equipe.", "url": "https://ciap-3-anos-dia1-2026.vercel.app/" },
+    { "title": "3º Prêmio de Inovação", "date": "24 de novembro de 2026", "description": "A conquista do ChatPP, que representou a UFG no Prêmio de Inovação do Setor Público de Goiás.", "url": "https://premio-inovacao-ciap-2026.vercel.app/" }
+  ],
+  "institutions": [
+    {
+      "name": "CIAP",
+      "url": "https://ciap.org.br/",
+      "links": [
+        { "name": "Instagram", "url": "https://www.instagram.com/ciap.br/" },
+        { "name": "YouTube", "url": "https://www.youtube.com/@ciap_br" },
+        { "name": "LinkedIn", "url": "https://www.linkedin.com/company/ciap-ufg/" }
+      ]
+    },
+    {
+      "name": "UFG",
+      "url": "https://ufg.br/",
+      "links": [
+        { "name": "Instagram", "url": "https://www.instagram.com/ufg_oficial/" },
+        { "name": "YouTube", "url": "https://www.youtube.com/channel/UCVEN3bSdTJsYvDM0JfqerYA" },
+        { "name": "LinkedIn", "url": "https://www.linkedin.com/school/universidade-federal-de-goias/" }
+      ]
+    }
+  ],
+  "creator": {
+    "name": "Yan Diamantino",
+    "links": [
+      { "name": "Instagram", "url": "https://www.instagram.com/yandiamantinobr/" },
+      { "name": "LinkedIn", "url": "https://www.linkedin.com/in/yandiamantinobr/" },
+      { "name": "GitHub", "url": "https://github.com/yandiamantinoBr" }
+    ]
+  },
+  "vozes": {
+    "title": "Vozes da Gestão Pública",
+    "url": "https://vgp-site.vercel.app/",
+    "description": "O podcast do CIAP com quem formula e executa políticas públicas.",
+    "image": "/assets/vozes.webp"
+  }
+}

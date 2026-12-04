@@ -1,0 +1,6 @@
+.vercel/
+dist/
+node_modules/
+desktop.ini
+Thumbs.db
+.env*
