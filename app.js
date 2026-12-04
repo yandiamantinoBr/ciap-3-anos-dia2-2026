@@ -197,8 +197,7 @@
     let current = state.current;
     let preparedFile;
     let pending;
-    let seekAfterLoad = 0;
-    let resumeAfterLoad = false;
+    let pendingPlayback;
     const sharing = shareLink(options, () => ({ title: state.title, url: new URL(current.route, state.origin).href }));
 
     function updateFileSupport() {
@@ -216,8 +215,12 @@
     function configure(next, writeHistory) {
       const switchVideo = next.play !== current.play;
       if (switchVideo) {
-        seekAfterLoad = Number.isFinite(video.currentTime) ? video.currentTime : 0;
-        resumeAfterLoad = !video.paused;
+        // A second selection can arrive while the first source still has no metadata.
+        const playback = pendingPlayback ?? {
+          time: Number.isFinite(video.currentTime) ? video.currentTime : 0,
+          resume: !video.paused,
+        };
+        pendingPlayback = { ...playback, source: new URL(next.play, location.href).href };
         video.pause();
         video.removeAttribute('src');
         player.classList.toggle('player-vertical', next.format === '9x16');
@@ -270,10 +273,11 @@
     });
     addEventListener('popstate', () => configure(state.variants.find(variant => variant.route === location.pathname) || state.current, false));
     video.addEventListener('loadedmetadata', () => {
-      if (seekAfterLoad > 0) video.currentTime = Math.min(seekAfterLoad, Math.max(0, video.duration - 0.1));
-      if (resumeAfterLoad) video.play().catch(() => {});
-      seekAfterLoad = 0;
-      resumeAfterLoad = false;
+      if (!pendingPlayback || pendingPlayback.source !== video.currentSrc) return;
+      const { time, resume } = pendingPlayback;
+      if (time > 0) video.currentTime = Math.min(time, Math.max(0, video.duration - 0.1));
+      pendingPlayback = undefined;
+      if (resume) video.play().catch(() => {});
     });
     video.addEventListener('error', () => { playerStatus.textContent = 'Falha ao carregar o vídeo. Tente outra versão ou baixe o MP4.'; });
     updateFileSupport();
