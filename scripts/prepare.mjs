@@ -161,10 +161,11 @@ for (const [index, row] of rows.entries()) {
   const vttText = await readFile(vtt, 'utf8');
   if (!/^\uFEFF?WEBVTT\b|^WEBVTT\b/.test(vttText) || !vttText.includes('-->')) throw new Error(`WebVTT inválido: ${id}`);
   if (!Number.isFinite(video.duration) || video.duration <= 0) throw new Error(`Duração inválida: ${id}`);
-  await copyFile(vtt, path.join(assets, 'legendas', `${id}.vtt`));
+  await writeFile(path.join(assets, 'legendas', `${id}.vtt`), `${vttText.trimEnd()}\n`);
   const srtFile = path.join(legendDir, `${id}.srt`);
-  if (!(await readFile(srtFile, 'utf8')).includes('-->')) throw new Error(`SRT inválido: ${id}`);
-  await copyFile(srtFile, path.join(assets, 'legendas', `${id}.srt`));
+  const srtText = await readFile(srtFile, 'utf8');
+  if (!srtText.includes('-->')) throw new Error(`SRT inválido: ${id}`);
+  await writeFile(path.join(assets, 'legendas', `${id}.srt`), `${srtText.trimEnd()}\n`);
   const at = timeOfCaption(vttText, video.duration);
   const sidecars = new Map();
   if (!preview) {

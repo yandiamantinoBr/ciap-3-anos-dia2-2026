@@ -1,0 +1,1743 @@
+{
+  "preview": false,
+  "cover": {
+    "id": "d2-419",
+    "title": "Inauguração da sede do CIAP",
+    "alt": "Convidados acompanham a abertura da fita azul diante das portas da sede do CIAP.",
+    "credit": "Yan Diamantino"
+  },
+  "videos": [
+    {
+      "id": "v01",
+      "slug": "v01",
+      "title": "Três anos, uma nova sede",
+      "category": "Encontro",
+      "description": "Na abertura das portas do Colabora+, o CIAP reúne quem pesquisa, desenvolve e usa inteligência artificial no serviço público.",
+      "duration": 70.112,
+      "variants": {
+        "v01-16x9-hd-com-legendas.mp4": {
+          "file": "v01-16x9-hd-com-legendas.mp4",
+          "bytes": 103747328,
+          "sha256": "5ea8b8136928160af4ad41bed0ee52cd121a95ad5f226081232318350c1e0fc2",
+          "width": 1920,
+          "height": 1080
+        },
+        "v01-16x9-leve-com-legendas.mp4": {
+          "file": "v01-16x9-leve-com-legendas.mp4",
+          "bytes": 14862882,
+          "sha256": "1be11fa6c11588c34c6a8bac099487ca92eb2e18cda11dfb5080b3b51690c21b",
+          "width": 1280,
+          "height": 720
+        },
+        "v01-16x9-hd-sem-legendas.mp4": {
+          "file": "v01-16x9-hd-sem-legendas.mp4",
+          "bytes": 103934086,
+          "sha256": "aad6d4b5dc058592d5ead3c5133ffcdc69d1725689df48c72e9cfd18a74ef161",
+          "width": 1920,
+          "height": 1080
+        },
+        "v01-16x9-leve-sem-legendas.mp4": {
+          "file": "v01-16x9-leve-sem-legendas.mp4",
+          "bytes": 14803330,
+          "sha256": "10fe319ddfdd7eaf3a1d459d9c8e70c325ef2e070c009cc4492d7244449ff07b",
+          "width": 1280,
+          "height": 720
+        },
+        "v01-9x16-hd-com-legendas.mp4": {
+          "file": "v01-9x16-hd-com-legendas.mp4",
+          "bytes": 98450944,
+          "sha256": "8d7dfc82be40d37be0576ef313dc532a5985f81e8d01864dd86cd1d9112bc64b",
+          "width": 1080,
+          "height": 1920
+        },
+        "v01-9x16-leve-com-legendas.mp4": {
+          "file": "v01-9x16-leve-com-legendas.mp4",
+          "bytes": 13572161,
+          "sha256": "c03247023c23f0c5319173f7e2fecf3d55e75d46da46d521e2fd87c1c788a6da",
+          "width": 720,
+          "height": 1280
+        },
+        "v01-9x16-hd-sem-legendas.mp4": {
+          "file": "v01-9x16-hd-sem-legendas.mp4",
+          "bytes": 98652179,
+          "sha256": "a3930b68d5b35f0fd5e16f47e553a786ec25f72df390bbe77f1c100d593aabab",
+          "width": 1080,
+          "height": 1920
+        },
+        "v01-9x16-leve-sem-legendas.mp4": {
+          "file": "v01-9x16-leve-sem-legendas.mp4",
+          "bytes": 13475496,
+          "sha256": "1c724a98dbb1fff585aedcfd1cc4273a31acf56e2a145e492cc8b9ef49129506",
+          "width": 720,
+          "height": 1280
+        }
+      }
+    },
+    {
+      "id": "v02",
+      "slug": "v02",
+      "title": "Portas abertas",
+      "category": "Encontro",
+      "description": "A fita se desfaz e a equipe convida o público a conhecer a sede no Parque Tecnológico Samambaia, em Goiânia.",
+      "duration": 39.998,
+      "variants": {
+        "v02-16x9-hd-com-legendas.mp4": {
+          "file": "v02-16x9-hd-com-legendas.mp4",
+          "bytes": 58781277,
+          "sha256": "0af1214a165b0721e8c1c2d9ee27aa295069073cb5982f4cf0fd1cba8b0585f7",
+          "width": 1920,
+          "height": 1080
+        },
+        "v02-16x9-leve-com-legendas.mp4": {
+          "file": "v02-16x9-leve-com-legendas.mp4",
+          "bytes": 9809229,
+          "sha256": "5a5bde1cc7043c6bd9c3b0e543f6a6494f11fb71aa527992f2ef03951efaf748",
+          "width": 1280,
+          "height": 720
+        },
+        "v02-16x9-hd-sem-legendas.mp4": {
+          "file": "v02-16x9-hd-sem-legendas.mp4",
+          "bytes": 59037416,
+          "sha256": "6be2fbd4cdf50795b6ab0074e02bfbed837dc720ff101c7d25c95cc65c7bbdc2",
+          "width": 1920,
+          "height": 1080
+        },
+        "v02-16x9-leve-sem-legendas.mp4": {
+          "file": "v02-16x9-leve-sem-legendas.mp4",
+          "bytes": 9794201,
+          "sha256": "dd09d02016a77c202920b3b78d1c7ebafab16211a90dc0e3c9e10eba08ce7640",
+          "width": 1280,
+          "height": 720
+        },
+        "v02-9x16-hd-com-legendas.mp4": {
+          "file": "v02-9x16-hd-com-legendas.mp4",
+          "bytes": 58321272,
+          "sha256": "03d34b5fce415ce990ba458ee7733937c699f21fed3ff643e8188a371ae4e542",
+          "width": 1080,
+          "height": 1920
+        },
+        "v02-9x16-leve-com-legendas.mp4": {
+          "file": "v02-9x16-leve-com-legendas.mp4",
+          "bytes": 9513663,
+          "sha256": "a2ebff17eb075f2754f510d8fb65eec040e2938746516a71d087d18f7acbee36",
+          "width": 720,
+          "height": 1280
+        },
+        "v02-9x16-hd-sem-legendas.mp4": {
+          "file": "v02-9x16-hd-sem-legendas.mp4",
+          "bytes": 58240524,
+          "sha256": "85101537a094c5e976f47678b544557eea00519d7211921498449eec63e60a65",
+          "width": 1080,
+          "height": 1920
+        },
+        "v02-9x16-leve-sem-legendas.mp4": {
+          "file": "v02-9x16-leve-sem-legendas.mp4",
+          "bytes": 9460074,
+          "sha256": "43fbb9fc22de143a4d9daf6d262f65e8d66518b3310922bcdb4f398359f8dd2e",
+          "width": 720,
+          "height": 1280
+        }
+      }
+    },
+    {
+      "id": "v03",
+      "slug": "v03",
+      "title": "Consumir ou produzir tecnologia?",
+      "category": "Entrevista",
+      "description": "André Macedo Santana discute o papel do Brasil no desenvolvimento de tecnologias de inteligência artificial.",
+      "duration": 56.014,
+      "variants": {
+        "v03-16x9-hd-com-legendas.mp4": {
+          "file": "v03-16x9-hd-com-legendas.mp4",
+          "bytes": 85988350,
+          "sha256": "64c720ac5aa0c61ed10b0d86a8ae566503f06aa5729697a67cf8b342716fd21e",
+          "width": 1920,
+          "height": 1080
+        },
+        "v03-16x9-leve-com-legendas.mp4": {
+          "file": "v03-16x9-leve-com-legendas.mp4",
+          "bytes": 12808217,
+          "sha256": "bf4663cc54b1cb921239f84a542ebdffc7bfc9245f852733c291ae9afd683604",
+          "width": 1280,
+          "height": 720
+        },
+        "v03-16x9-hd-sem-legendas.mp4": {
+          "file": "v03-16x9-hd-sem-legendas.mp4",
+          "bytes": 86390551,
+          "sha256": "0a946c7c0156d761e8c149b539331554f58447634eaff283878fd9eff42186c7",
+          "width": 1920,
+          "height": 1080
+        },
+        "v03-16x9-leve-sem-legendas.mp4": {
+          "file": "v03-16x9-leve-sem-legendas.mp4",
+          "bytes": 12693129,
+          "sha256": "1c4f88f3f0309ee2e54aeb7b3e8345f8f422137443ae814fde98ffb317b2cc91",
+          "width": 1280,
+          "height": 720
+        },
+        "v03-9x16-hd-com-legendas.mp4": {
+          "file": "v03-9x16-hd-com-legendas.mp4",
+          "bytes": 82077389,
+          "sha256": "ced8d6858808e9f59f7591f4984bd2cad10064ec887faaa828c59016fb10b2af",
+          "width": 1080,
+          "height": 1920
+        },
+        "v03-9x16-leve-com-legendas.mp4": {
+          "file": "v03-9x16-leve-com-legendas.mp4",
+          "bytes": 13287184,
+          "sha256": "f7706f46aceebfa403af9aa34479ae022ebf91d6dce5a3d0975bf8e214fa2250",
+          "width": 720,
+          "height": 1280
+        },
+        "v03-9x16-hd-sem-legendas.mp4": {
+          "file": "v03-9x16-hd-sem-legendas.mp4",
+          "bytes": 82188480,
+          "sha256": "e09dcc71927182b16dff71447876ea4cc4e764b1630857beba0765f18215cfe1",
+          "width": 1080,
+          "height": 1920
+        },
+        "v03-9x16-leve-sem-legendas.mp4": {
+          "file": "v03-9x16-leve-sem-legendas.mp4",
+          "bytes": 13162898,
+          "sha256": "233940a0d620e6592fc93fcf0a6f05996eed3106a1ab56fd2be235a5a73ad3c9",
+          "width": 720,
+          "height": 1280
+        }
+      }
+    },
+    {
+      "id": "v04",
+      "slug": "v04",
+      "title": "O foco são as políticas públicas",
+      "category": "Abertura",
+      "description": "Angelita Pereira de Lima fala sobre o que dá sentido à pesquisa em inteligência artificial na universidade.",
+      "duration": 33.033,
+      "variants": {
+        "v04-16x9-hd-com-legendas.mp4": {
+          "file": "v04-16x9-hd-com-legendas.mp4",
+          "bytes": 45375169,
+          "sha256": "ccf1b0c5992e12823cba2f1556e20264a3a6fd90b15c82d5f1bd3a185c627664",
+          "width": 1920,
+          "height": 1080
+        },
+        "v04-16x9-leve-com-legendas.mp4": {
+          "file": "v04-16x9-leve-com-legendas.mp4",
+          "bytes": 7059804,
+          "sha256": "abc2d37db64d92c83ad7f03f2792e9e74a97201da154eee350df5e1d2c95c591",
+          "width": 1280,
+          "height": 720
+        },
+        "v04-16x9-hd-sem-legendas.mp4": {
+          "file": "v04-16x9-hd-sem-legendas.mp4",
+          "bytes": 45533007,
+          "sha256": "ed32c129c615b11918aea5879260296b2c4cb4e3e814a1611db939dca04f77c8",
+          "width": 1920,
+          "height": 1080
+        },
+        "v04-16x9-leve-sem-legendas.mp4": {
+          "file": "v04-16x9-leve-sem-legendas.mp4",
+          "bytes": 7023062,
+          "sha256": "1d36e339cf05b086c7eb6dd5258b7c58c97a6dd8aec5a9e268fa17fad66b3286",
+          "width": 1280,
+          "height": 720
+        },
+        "v04-9x16-hd-com-legendas.mp4": {
+          "file": "v04-9x16-hd-com-legendas.mp4",
+          "bytes": 47475273,
+          "sha256": "bef28435e93da65cfa032cdd0b11ada9c8b37643812450921126ba62d14a387a",
+          "width": 1080,
+          "height": 1920
+        },
+        "v04-9x16-leve-com-legendas.mp4": {
+          "file": "v04-9x16-leve-com-legendas.mp4",
+          "bytes": 7804966,
+          "sha256": "58c8b2f5a8d675f0b3fb2bf9e17736ee8933b65273a697e3208adae68ffc6197",
+          "width": 720,
+          "height": 1280
+        },
+        "v04-9x16-hd-sem-legendas.mp4": {
+          "file": "v04-9x16-hd-sem-legendas.mp4",
+          "bytes": 47381066,
+          "sha256": "216847a3e6ef47f68e90f3778eb29cbad7973494c656be9eea99f4ea372b44a6",
+          "width": 1080,
+          "height": 1920
+        },
+        "v04-9x16-leve-sem-legendas.mp4": {
+          "file": "v04-9x16-leve-sem-legendas.mp4",
+          "bytes": 7756577,
+          "sha256": "c451f97945dd0b4083b3bd0389ad6c8c25573f040f6aa14386dacdb01fd698e3",
+          "width": 720,
+          "height": 1280
+        }
+      }
+    },
+    {
+      "id": "v05",
+      "slug": "v05",
+      "title": "Inteligência artificial nos municípios",
+      "category": "Entrevista",
+      "description": "Paulo Jannuzzi apresenta os desafios de levar ferramentas de gestão aos serviços públicos municipais.",
+      "duration": 54.513,
+      "variants": {
+        "v05-16x9-hd-com-legendas.mp4": {
+          "file": "v05-16x9-hd-com-legendas.mp4",
+          "bytes": 70418200,
+          "sha256": "c83b7ce0d042181202f10626dca1ac9f19d1874ef46f0b622bef06cdcf82f532",
+          "width": 1920,
+          "height": 1080
+        },
+        "v05-16x9-leve-com-legendas.mp4": {
+          "file": "v05-16x9-leve-com-legendas.mp4",
+          "bytes": 11105988,
+          "sha256": "525ae2334e25435b6c0129ed78bbaec2aa90b2d7bb0eae1f787a2089f5e17183",
+          "width": 1280,
+          "height": 720
+        },
+        "v05-16x9-hd-sem-legendas.mp4": {
+          "file": "v05-16x9-hd-sem-legendas.mp4",
+          "bytes": 71185387,
+          "sha256": "7701cbe94fba634c4ba1777599401635f83f805414d2ce2a1ee042dd88dc525b",
+          "width": 1920,
+          "height": 1080
+        },
+        "v05-16x9-leve-sem-legendas.mp4": {
+          "file": "v05-16x9-leve-sem-legendas.mp4",
+          "bytes": 11023414,
+          "sha256": "8df5e1d522c68b64eff7271f0155db32bfa351cbcc903905d8a46ffb5648f6bb",
+          "width": 1280,
+          "height": 720
+        },
+        "v05-9x16-hd-com-legendas.mp4": {
+          "file": "v05-9x16-hd-com-legendas.mp4",
+          "bytes": 82923528,
+          "sha256": "270689652760091b8ea49d56bf915feb32df145cf996bd5dc305dca641790df0",
+          "width": 1080,
+          "height": 1920
+        },
+        "v05-9x16-leve-com-legendas.mp4": {
+          "file": "v05-9x16-leve-com-legendas.mp4",
+          "bytes": 13285295,
+          "sha256": "d320cafface38ca12c8efbf4594ef8787f4f85dcae4408c57edf0bb4092052c6",
+          "width": 720,
+          "height": 1280
+        },
+        "v05-9x16-hd-sem-legendas.mp4": {
+          "file": "v05-9x16-hd-sem-legendas.mp4",
+          "bytes": 82980514,
+          "sha256": "e29741088ede72feb8c5bc1c38ec66ff6bb8028ad6211ff1464537a66c762c24",
+          "width": 1080,
+          "height": 1920
+        },
+        "v05-9x16-leve-sem-legendas.mp4": {
+          "file": "v05-9x16-leve-sem-legendas.mp4",
+          "bytes": 13181023,
+          "sha256": "23063a18fdedb321306654331d61710712b4ae080804f57985f6ac8df3d108c1",
+          "width": 720,
+          "height": 1280
+        }
+      }
+    },
+    {
+      "id": "v06",
+      "slug": "v06",
+      "title": "Quem a política pública alcança",
+      "category": "Abertura",
+      "description": "Sandramara Matias Chaves fala das pessoas que precisam entrar no campo de visão da gestão pública.",
+      "duration": 44.67,
+      "variants": {
+        "v06-16x9-hd-com-legendas.mp4": {
+          "file": "v06-16x9-hd-com-legendas.mp4",
+          "bytes": 55958603,
+          "sha256": "a4b703a301f9ec9327dd4fb3ebd6141ce7cc1aac3ea99dcbcac3966f9c1fc185",
+          "width": 1920,
+          "height": 1080
+        },
+        "v06-16x9-leve-com-legendas.mp4": {
+          "file": "v06-16x9-leve-com-legendas.mp4",
+          "bytes": 8964853,
+          "sha256": "fe13f255b3d023c858c1cbc7e473c524582c79e4d2c18d43a9298da790be5dfd",
+          "width": 1280,
+          "height": 720
+        },
+        "v06-16x9-hd-sem-legendas.mp4": {
+          "file": "v06-16x9-hd-sem-legendas.mp4",
+          "bytes": 55773563,
+          "sha256": "763054283197a2f2720591565e160edda990ac6ba7f8ea4cf80f35e5e21e96d4",
+          "width": 1920,
+          "height": 1080
+        },
+        "v06-16x9-leve-sem-legendas.mp4": {
+          "file": "v06-16x9-leve-sem-legendas.mp4",
+          "bytes": 8837615,
+          "sha256": "f83f63f0abdb9bf17376d53a0c51353a9c44d6ad94979b31e149e9fe1ffc4bd2",
+          "width": 1280,
+          "height": 720
+        },
+        "v06-9x16-hd-com-legendas.mp4": {
+          "file": "v06-9x16-hd-com-legendas.mp4",
+          "bytes": 60776332,
+          "sha256": "16eab325cd3f6e9c4fd73b6b32453ee2ffce04ed13e5e6188c5f563afb057fc9",
+          "width": 1080,
+          "height": 1920
+        },
+        "v06-9x16-leve-com-legendas.mp4": {
+          "file": "v06-9x16-leve-com-legendas.mp4",
+          "bytes": 9821999,
+          "sha256": "b6629c403e4af5e1d8419f85faded08d200b68a0febf2ef5973070868bea3708",
+          "width": 720,
+          "height": 1280
+        },
+        "v06-9x16-hd-sem-legendas.mp4": {
+          "file": "v06-9x16-hd-sem-legendas.mp4",
+          "bytes": 60591800,
+          "sha256": "b5a24138e7f9c95c4a3af17aa6625984b1cf2b7553b87da07ecb9fec6ff4cb0b",
+          "width": 1080,
+          "height": 1920
+        },
+        "v06-9x16-leve-sem-legendas.mp4": {
+          "file": "v06-9x16-leve-sem-legendas.mp4",
+          "bytes": 9683677,
+          "sha256": "f3c0bac315986258bef2ffe9ab95f25bf5275ecfd62901fe71f71e849ec23b73",
+          "width": 720,
+          "height": 1280
+        }
+      }
+    },
+    {
+      "id": "v07",
+      "slug": "v07",
+      "title": "Uma praça, uma biblioteca",
+      "category": "Conferência",
+      "description": "O orçamento participativo do Piauí é o exemplo de André Macedo Santana para discutir como a população escolhe prioridades.",
+      "duration": 37.287,
+      "variants": {
+        "v07-16x9-hd-com-legendas.mp4": {
+          "file": "v07-16x9-hd-com-legendas.mp4",
+          "bytes": 51031761,
+          "sha256": "c9b9a754acf32d1ea3c68dd69833cc6c0160de74b9afabd86ea2ac13dcf2165c",
+          "width": 1920,
+          "height": 1080
+        },
+        "v07-16x9-leve-com-legendas.mp4": {
+          "file": "v07-16x9-leve-com-legendas.mp4",
+          "bytes": 8424954,
+          "sha256": "644f7daf5650ffc261bc28ed5a517ec6ca2c62a0396662aaf8cfc476c3d832ff",
+          "width": 1280,
+          "height": 720
+        },
+        "v07-16x9-hd-sem-legendas.mp4": {
+          "file": "v07-16x9-hd-sem-legendas.mp4",
+          "bytes": 51289661,
+          "sha256": "0cf5a49df953b6544c0c8fe5b4f5813a9998159fc298f4e5f6e5c8a0883e8c85",
+          "width": 1920,
+          "height": 1080
+        },
+        "v07-16x9-leve-sem-legendas.mp4": {
+          "file": "v07-16x9-leve-sem-legendas.mp4",
+          "bytes": 8345093,
+          "sha256": "c31ba9bdad8eb112be26443f837f1469a4528cb0455af14c429196336357e3ae",
+          "width": 1280,
+          "height": 720
+        },
+        "v07-9x16-hd-com-legendas.mp4": {
+          "file": "v07-9x16-hd-com-legendas.mp4",
+          "bytes": 48518835,
+          "sha256": "707adb44bb343d42ef8a74905b583a777633bf7fda7517ae85b2da4927463a3a",
+          "width": 1080,
+          "height": 1920
+        },
+        "v07-9x16-leve-com-legendas.mp4": {
+          "file": "v07-9x16-leve-com-legendas.mp4",
+          "bytes": 7371900,
+          "sha256": "29e96be5658dfc75d621447dec1ef7b66685c179fea3947fd63682901073b97f",
+          "width": 720,
+          "height": 1280
+        },
+        "v07-9x16-hd-sem-legendas.mp4": {
+          "file": "v07-9x16-hd-sem-legendas.mp4",
+          "bytes": 48544081,
+          "sha256": "b10980433084ff8fee21d2daccfbd4a524bd8a269875deba3fbba4b532b6aebe",
+          "width": 1080,
+          "height": 1920
+        },
+        "v07-9x16-leve-sem-legendas.mp4": {
+          "file": "v07-9x16-leve-sem-legendas.mp4",
+          "bytes": 7248049,
+          "sha256": "27694a57899f46f63d8b34ba1ed90e4f2c7dfcc37f56eee5c6822e6f042fde02",
+          "width": 720,
+          "height": 1280
+        }
+      }
+    },
+    {
+      "id": "v08",
+      "slug": "v08",
+      "title": "Goiás em diálogo",
+      "category": "Entrevista",
+      "description": "Thiago Fagury comenta a aproximação entre a pesquisa da universidade e a gestão estadual.",
+      "duration": 38.538,
+      "variants": {
+        "v08-16x9-hd-com-legendas.mp4": {
+          "file": "v08-16x9-hd-com-legendas.mp4",
+          "bytes": 58227292,
+          "sha256": "f1cf112e0f39f7ce7853ca231907265bd7b43e2f5d8cc1e4b9e2d64b26e0f582",
+          "width": 1920,
+          "height": 1080
+        },
+        "v08-16x9-leve-com-legendas.mp4": {
+          "file": "v08-16x9-leve-com-legendas.mp4",
+          "bytes": 9894408,
+          "sha256": "6afed3c36c56d09a7768f94285227686bf23e9b3269a139ff517893b0ac43426",
+          "width": 1280,
+          "height": 720
+        },
+        "v08-16x9-hd-sem-legendas.mp4": {
+          "file": "v08-16x9-hd-sem-legendas.mp4",
+          "bytes": 58219987,
+          "sha256": "2e9bb7081002f13b5c39ebfef3e6a363b048be2c9815face1220f7c0b744761b",
+          "width": 1920,
+          "height": 1080
+        },
+        "v08-16x9-leve-sem-legendas.mp4": {
+          "file": "v08-16x9-leve-sem-legendas.mp4",
+          "bytes": 9887833,
+          "sha256": "21dea6cf3f8b63bfb47dd3cfeed1cb7fcde95211ecabdeb256e1463d607816cc",
+          "width": 1280,
+          "height": 720
+        },
+        "v08-9x16-hd-com-legendas.mp4": {
+          "file": "v08-9x16-hd-com-legendas.mp4",
+          "bytes": 58737700,
+          "sha256": "bc92b6ab3c343253a669bd860cc27baca37691254169b9d37dbd0db47655d6c3",
+          "width": 1080,
+          "height": 1920
+        },
+        "v08-9x16-leve-com-legendas.mp4": {
+          "file": "v08-9x16-leve-com-legendas.mp4",
+          "bytes": 11299727,
+          "sha256": "d357cb64f12aff09f6cd9f28bf87dc88c784644c4c97524250ef4b79552c0dcb",
+          "width": 720,
+          "height": 1280
+        },
+        "v08-9x16-hd-sem-legendas.mp4": {
+          "file": "v08-9x16-hd-sem-legendas.mp4",
+          "bytes": 58829281,
+          "sha256": "ccd0540be42177e8bb7576d7938baa6ba33ffd68b3fcf40abbfeb18f5e7a8808",
+          "width": 1080,
+          "height": 1920
+        },
+        "v08-9x16-leve-sem-legendas.mp4": {
+          "file": "v08-9x16-leve-sem-legendas.mp4",
+          "bytes": 11257557,
+          "sha256": "63c3c526f1267615bb3ba3821ed0605dd2ced4752f346f0ea4f8ee7df8234a44",
+          "width": 720,
+          "height": 1280
+        }
+      }
+    },
+    {
+      "id": "v09",
+      "slug": "v09",
+      "title": "Do cartório ao gov.br",
+      "category": "Debate",
+      "description": "Cláudia Souza Passador recupera uma experiência cotidiana para falar da transformação digital nos serviços públicos.",
+      "duration": 42.542,
+      "variants": {
+        "v09-16x9-hd-com-legendas.mp4": {
+          "file": "v09-16x9-hd-com-legendas.mp4",
+          "bytes": 62829784,
+          "sha256": "1c9e58e292b8025497604aa690a1c4dd6fd9053ed9ef8758d54fdefd1f4b2582",
+          "width": 1920,
+          "height": 1080
+        },
+        "v09-16x9-leve-com-legendas.mp4": {
+          "file": "v09-16x9-leve-com-legendas.mp4",
+          "bytes": 9321972,
+          "sha256": "f2464782342f10b97fdcf2662d2eb7ea7c3aaf4b6fe0fb683cfead8daacd70fd",
+          "width": 1280,
+          "height": 720
+        },
+        "v09-16x9-hd-sem-legendas.mp4": {
+          "file": "v09-16x9-hd-sem-legendas.mp4",
+          "bytes": 63060897,
+          "sha256": "18e130dae3c3716419938762e0c9eb3a99e86b1d976b592bf1539563c697ddfa",
+          "width": 1920,
+          "height": 1080
+        },
+        "v09-16x9-leve-sem-legendas.mp4": {
+          "file": "v09-16x9-leve-sem-legendas.mp4",
+          "bytes": 9229211,
+          "sha256": "16eeee3de3778a511d9318955565745a979a297f6142f1f27b2c7aa5e57593bf",
+          "width": 1280,
+          "height": 720
+        },
+        "v09-9x16-hd-com-legendas.mp4": {
+          "file": "v09-9x16-hd-com-legendas.mp4",
+          "bytes": 63211493,
+          "sha256": "90c5df2214c22ff8cf6c47aa9b0ecb3ae08ee8a913766347aa4323565ee076c9",
+          "width": 1080,
+          "height": 1920
+        },
+        "v09-9x16-leve-com-legendas.mp4": {
+          "file": "v09-9x16-leve-com-legendas.mp4",
+          "bytes": 9482661,
+          "sha256": "db7bef6f205f33c8ecf31616003dd9e47b5f5de70d644db917df2e248222e2d5",
+          "width": 720,
+          "height": 1280
+        },
+        "v09-9x16-hd-sem-legendas.mp4": {
+          "file": "v09-9x16-hd-sem-legendas.mp4",
+          "bytes": 63498525,
+          "sha256": "5d94a1afdce3fd14adde44e104c4b95e057d8f313b3f4fc373b9f6d1d0e9e1cb",
+          "width": 1080,
+          "height": 1920
+        },
+        "v09-9x16-leve-sem-legendas.mp4": {
+          "file": "v09-9x16-leve-sem-legendas.mp4",
+          "bytes": 9472135,
+          "sha256": "1fa7b86075d3c563bc0c35da2335301c1042d0013378d6f008ea045607f9efdd",
+          "width": 720,
+          "height": 1280
+        }
+      }
+    },
+    {
+      "id": "v10",
+      "slug": "v10",
+      "title": "Uma pergunta sobre democracia",
+      "category": "Debate",
+      "description": "Uma intervenção da plateia leva à mesa o debate sobre inteligência artificial e democracia.",
+      "duration": 63.939,
+      "variants": {
+        "v10-16x9-hd-com-legendas.mp4": {
+          "file": "v10-16x9-hd-com-legendas.mp4",
+          "bytes": 92926397,
+          "sha256": "d4373bca802b588979dea3639c701dae81a085216c945ed7fda7a39913021e88",
+          "width": 1920,
+          "height": 1080
+        },
+        "v10-16x9-leve-com-legendas.mp4": {
+          "file": "v10-16x9-leve-com-legendas.mp4",
+          "bytes": 14122980,
+          "sha256": "b67dc2c3ffd8bddff47c3e0537e25b84e0743c7cc5f8b651fcdb2f50fe5d7fd1",
+          "width": 1280,
+          "height": 720
+        },
+        "v10-16x9-hd-sem-legendas.mp4": {
+          "file": "v10-16x9-hd-sem-legendas.mp4",
+          "bytes": 92830875,
+          "sha256": "971df5a7fbd0bb3d0d5bc5216791f8fd0ac357c711a02371a466d0d509a95426",
+          "width": 1920,
+          "height": 1080
+        },
+        "v10-16x9-leve-sem-legendas.mp4": {
+          "file": "v10-16x9-leve-sem-legendas.mp4",
+          "bytes": 13983119,
+          "sha256": "3b0a073be4789f816b6ec8101ba500e2187f8ff25939df1eab7f7df5e37aaff1",
+          "width": 1280,
+          "height": 720
+        },
+        "v10-9x16-hd-com-legendas.mp4": {
+          "file": "v10-9x16-hd-com-legendas.mp4",
+          "bytes": 95476016,
+          "sha256": "4b60b2db0fcebba6654686173a83d38bb793c091dbbebd20e7ef861408e089c3",
+          "width": 1080,
+          "height": 1920
+        },
+        "v10-9x16-leve-com-legendas.mp4": {
+          "file": "v10-9x16-leve-com-legendas.mp4",
+          "bytes": 14358199,
+          "sha256": "86947d35c3651666a036b846675a9458b9bd0a16e6fe7652c0cdb91918486212",
+          "width": 720,
+          "height": 1280
+        },
+        "v10-9x16-hd-sem-legendas.mp4": {
+          "file": "v10-9x16-hd-sem-legendas.mp4",
+          "bytes": 95609081,
+          "sha256": "8d3592caa5168423d6fd5042441b2be5b7502f12c5736eb54ce68e91c824b781",
+          "width": 1080,
+          "height": 1920
+        },
+        "v10-9x16-leve-sem-legendas.mp4": {
+          "file": "v10-9x16-leve-sem-legendas.mp4",
+          "bytes": 14267065,
+          "sha256": "d68575da885ca1ad905ab4a5f54dbeff0ce0c97140f0c2068c4d1674d31c3fa8",
+          "width": 720,
+          "height": 1280
+        }
+      }
+    },
+    {
+      "id": "v11",
+      "slug": "v11",
+      "title": "Quem faz o CIAP",
+      "category": "Encontro",
+      "description": "Vicente Ferreira apresenta as pessoas por trás da construção coletiva do centro.",
+      "duration": 34.117,
+      "variants": {
+        "v11-16x9-hd-com-legendas.mp4": {
+          "file": "v11-16x9-hd-com-legendas.mp4",
+          "bytes": 43690749,
+          "sha256": "93dfd9d270138a972c6330740bba7585b9ad5c8d85f8ef0e7b5bb9a2f631c72f",
+          "width": 1920,
+          "height": 1080
+        },
+        "v11-16x9-leve-com-legendas.mp4": {
+          "file": "v11-16x9-leve-com-legendas.mp4",
+          "bytes": 6064202,
+          "sha256": "93265cf07c4ff93c597ab1b4ae10bb845838b67cb23b5738aa3611f929dac267",
+          "width": 1280,
+          "height": 720
+        },
+        "v11-16x9-hd-sem-legendas.mp4": {
+          "file": "v11-16x9-hd-sem-legendas.mp4",
+          "bytes": 43836050,
+          "sha256": "3a7d5129b7b0a30347bc30c296b316c518b17f9a547b255926f6d111ee4de30a",
+          "width": 1920,
+          "height": 1080
+        },
+        "v11-16x9-leve-sem-legendas.mp4": {
+          "file": "v11-16x9-leve-sem-legendas.mp4",
+          "bytes": 5982849,
+          "sha256": "48b105ddd6045e705558aeddbff86e36e9bfbe26742c407b7dcf3f2d6163323d",
+          "width": 1280,
+          "height": 720
+        },
+        "v11-9x16-hd-com-legendas.mp4": {
+          "file": "v11-9x16-hd-com-legendas.mp4",
+          "bytes": 40862783,
+          "sha256": "b223e5f52f828ca2633ad1abed4386472f7794c52339654b5514f70f7fcc89a4",
+          "width": 1080,
+          "height": 1920
+        },
+        "v11-9x16-leve-com-legendas.mp4": {
+          "file": "v11-9x16-leve-com-legendas.mp4",
+          "bytes": 5620021,
+          "sha256": "8f433fee0bf6d350ea5f35db8f2102f00c86f291e061e6d8ead2517591e0ebce",
+          "width": 720,
+          "height": 1280
+        },
+        "v11-9x16-hd-sem-legendas.mp4": {
+          "file": "v11-9x16-hd-sem-legendas.mp4",
+          "bytes": 40949648,
+          "sha256": "2dd73b19bd42e497088122098884bdcc548fd7e3845b6ae5966815e01b34c99f",
+          "width": 1080,
+          "height": 1920
+        },
+        "v11-9x16-leve-sem-legendas.mp4": {
+          "file": "v11-9x16-leve-sem-legendas.mp4",
+          "bytes": 5556767,
+          "sha256": "bfdfbb07673ce4db7dce77ba1a20caf182845aa0688fde92bda9b9bb73338d32",
+          "width": 720,
+          "height": 1280
+        }
+      }
+    },
+    {
+      "id": "v12",
+      "slug": "v12",
+      "title": "O sentido da cooperação",
+      "category": "Entrevista",
+      "description": "João Luiz Passador celebra a rede de cooperação do CIAP e defende uma tecnologia a serviço da dignidade e da felicidade das pessoas.",
+      "duration": 56.89,
+      "variants": {
+        "v12-16x9-hd-com-legendas.mp4": {
+          "file": "v12-16x9-hd-com-legendas.mp4",
+          "bytes": 81536691,
+          "sha256": "15d436b0ccef1e2484eb36aa77479e18967eb8b920ef549648dd61521cbd0d70",
+          "width": 1920,
+          "height": 1080
+        },
+        "v12-16x9-leve-com-legendas.mp4": {
+          "file": "v12-16x9-leve-com-legendas.mp4",
+          "bytes": 12411240,
+          "sha256": "54df4007234570c6ba0f55bf2a0e27697e3581bfa4cff938b1ee4cfb2fc558fb",
+          "width": 1280,
+          "height": 720
+        },
+        "v12-16x9-hd-sem-legendas.mp4": {
+          "file": "v12-16x9-hd-sem-legendas.mp4",
+          "bytes": 81883199,
+          "sha256": "104dc76443976023ef603a76ff9b0b0dba407a38962bb983ab16d294f87f1f69",
+          "width": 1920,
+          "height": 1080
+        },
+        "v12-16x9-leve-sem-legendas.mp4": {
+          "file": "v12-16x9-leve-sem-legendas.mp4",
+          "bytes": 12312509,
+          "sha256": "18ffeb8fe4f7dc875a665acbd8844dfcf201c2dcd7063400b3854b18f6694c8b",
+          "width": 1280,
+          "height": 720
+        },
+        "v12-9x16-hd-com-legendas.mp4": {
+          "file": "v12-9x16-hd-com-legendas.mp4",
+          "bytes": 78639894,
+          "sha256": "4813a61c315f3be96cae95fc0b02ebe4395cef0c4ce6e6a0ff4b8672cee54c0b",
+          "width": 1080,
+          "height": 1920
+        },
+        "v12-9x16-leve-com-legendas.mp4": {
+          "file": "v12-9x16-leve-com-legendas.mp4",
+          "bytes": 12852498,
+          "sha256": "87d654ca8553d328d254edbfe2e70a07033cffdadd16dba6dfc08c749dc4093a",
+          "width": 720,
+          "height": 1280
+        },
+        "v12-9x16-hd-sem-legendas.mp4": {
+          "file": "v12-9x16-hd-sem-legendas.mp4",
+          "bytes": 78590418,
+          "sha256": "291ae9f2fe2c92f4f6f0e893c3a820006e774d7812ae8954bb96a69fb0c3708c",
+          "width": 1080,
+          "height": 1920
+        },
+        "v12-9x16-leve-sem-legendas.mp4": {
+          "file": "v12-9x16-leve-sem-legendas.mp4",
+          "bytes": 12739119,
+          "sha256": "4b46be5e000315b65ef8602ab3b7639656f334050bf0252c83036e23422209d6",
+          "width": 720,
+          "height": 1280
+        }
+      }
+    }
+  ],
+  "photos": [
+    {
+      "id": "d2-001",
+      "title": "Café da manhã",
+      "category": "Recepção",
+      "alt": "Frutas, pães e flores sobre a mesa do café.",
+      "featured": false,
+      "download": {
+        "file": "d2-001.jpg",
+        "bytes": 6984723,
+        "sha256": "e39c2212cd0dab9f2efeb35d77857c692a4759040805828c3475167f90423b4a"
+      },
+      "social": {
+        "file": "d2-001-social-4x5.jpg",
+        "bytes": 616274,
+        "sha256": "731443d1407755e306c4004532f437de9155f4616b3e6fe2d370bf3093c99e77"
+      },
+      "width": 1560,
+      "height": 1040
+    },
+    {
+      "id": "d2-011",
+      "title": "Chegada ao CIAP",
+      "category": "Recepção",
+      "alt": "Participantes se servem diante do painel azul do CIAP.",
+      "featured": false,
+      "download": {
+        "file": "d2-011.jpg",
+        "bytes": 7453487,
+        "sha256": "43aebb06dc2a5bdc4eec51d21d57d1a144968403deb43536634b463aadf65937"
+      },
+      "width": 1560,
+      "height": 1040
+    },
+    {
+      "id": "d2-039",
+      "title": "Antes da abertura",
+      "category": "Recepção",
+      "alt": "Púlpito de madeira e bandeiras junto à janela.",
+      "featured": false,
+      "download": {
+        "file": "d2-039.jpg",
+        "bytes": 4121221,
+        "sha256": "39be3b13165f7bd8c54cbadc504e735fa1eacf921a4af2534555998d30a82d7a"
+      },
+      "width": 1560,
+      "height": 1305
+    },
+    {
+      "id": "d2-046",
+      "title": "Chegada dos convidados",
+      "category": "Recepção",
+      "alt": "Três convidados caminham e conversam no corredor.",
+      "featured": false,
+      "download": {
+        "file": "d2-046.jpg",
+        "bytes": 5989645,
+        "sha256": "b09be267bd5103d91ba7d4fa6d3accce08bbf332b245e094ecf416e54b6abdbe"
+      },
+      "width": 1560,
+      "height": 1314
+    },
+    {
+      "id": "d2-059",
+      "title": "Boas-vindas",
+      "category": "Recepção",
+      "alt": "Participante de blusa vinho sorri no corredor.",
+      "featured": false,
+      "download": {
+        "file": "d2-059.jpg",
+        "bytes": 5488414,
+        "sha256": "f5915363880c884e31db45f3adc7a0bc029cd16c5475ef155ea9cfcd7cc33920"
+      },
+      "social": {
+        "file": "d2-059-social-4x5.jpg",
+        "bytes": 438518,
+        "sha256": "49860bc8f74325022beb563355b25f32faf1c4dcfa224d246781910a2b4f8bbf"
+      },
+      "width": 1560,
+      "height": 1040
+    },
+    {
+      "id": "d2-064",
+      "title": "Reencontro",
+      "category": "Recepção",
+      "alt": "Duas pessoas se abraçam na chegada ao encontro.",
+      "featured": false,
+      "download": {
+        "file": "d2-064.jpg",
+        "bytes": 5333180,
+        "sha256": "374bf9e80a13b7ac06d2365ee153948e3015c0476a22b3124169cd237b6171ee"
+      },
+      "width": 1560,
+      "height": 1167
+    },
+    {
+      "id": "d2-072",
+      "title": "A caminho do auditório",
+      "category": "Recepção",
+      "alt": "Convidada de blazer claro sorri no corredor.",
+      "featured": false,
+      "download": {
+        "file": "d2-072.jpg",
+        "bytes": 5160243,
+        "sha256": "1bddda4d699680856f300b82e200a64bbaff2118d99e83edb28bfded6de6fc8a"
+      },
+      "social": {
+        "file": "d2-072-social-4x5.jpg",
+        "bytes": 490743,
+        "sha256": "286896c3de4df507950f6128ee025938fbf47a2178e82fa189f5f8eada43aca0"
+      },
+      "width": 1560,
+      "height": 1259
+    },
+    {
+      "id": "d2-079",
+      "title": "Conversa no saguão",
+      "category": "Recepção",
+      "alt": "Participante de blusa verde conversa ao lado das portas de vidro.",
+      "featured": false,
+      "download": {
+        "file": "d2-079.jpg",
+        "bytes": 4263670,
+        "sha256": "05647c9bb1a73fb034f3b3a4d582781783908d8bac11959e5955d95c6f256fef"
+      },
+      "social": {
+        "file": "d2-079-social-4x5.jpg",
+        "bytes": 388923,
+        "sha256": "fc7cac43c30a4f0aaddd0b3d3bfdf7bc152f44ab05bc01e7360ca483bd51a4cf"
+      },
+      "width": 1560,
+      "height": 1362
+    },
+    {
+      "id": "d2-088",
+      "title": "Sorrisos na chegada",
+      "category": "Recepção",
+      "alt": "Duas participantes riem durante uma conversa no saguão.",
+      "featured": true,
+      "download": {
+        "file": "d2-088.jpg",
+        "bytes": 7277986,
+        "sha256": "cafb6553715686037963db6bdf0e61401ea018d354db38bffdff4460fb6f0c5a"
+      },
+      "width": 1560,
+      "height": 1040
+    },
+    {
+      "id": "d2-101",
+      "title": "Entre conversas",
+      "category": "Recepção",
+      "alt": "Participante sorri em uma roda de conversa.",
+      "featured": false,
+      "download": {
+        "file": "d2-101.jpg",
+        "bytes": 2322597,
+        "sha256": "a9303afc68076d419fb3ada4c46016c34dcf05a26819988e7925077684abd977"
+      },
+      "width": 1560,
+      "height": 1082
+    },
+    {
+      "id": "d2-119",
+      "title": "O público se reúne",
+      "category": "Abertura",
+      "alt": "Vista das fileiras de participantes ao lado das janelas.",
+      "featured": false,
+      "download": {
+        "file": "d2-119.jpg",
+        "bytes": 7473901,
+        "sha256": "463d330f52adea92afd57dbde4e8481e9ca218c3d597f729da9c0181517104bd"
+      },
+      "width": 1560,
+      "height": 1040
+    },
+    {
+      "id": "d2-126",
+      "title": "Primeira fila",
+      "category": "Abertura",
+      "alt": "Convidados acompanham a abertura desde as primeiras cadeiras.",
+      "featured": false,
+      "download": {
+        "file": "d2-126.jpg",
+        "bytes": 5378148,
+        "sha256": "28672ddb815c4d3807a7351fef2c6fcb32fa34507e323a19f5373cdb9b520704"
+      },
+      "width": 1560,
+      "height": 1040
+    },
+    {
+      "id": "d2-132",
+      "title": "Início da cerimônia",
+      "category": "Abertura",
+      "alt": "Leitura ao microfone, com os integrantes da mesa ao fundo.",
+      "featured": false,
+      "download": {
+        "file": "d2-132.jpg",
+        "bytes": 6787580,
+        "sha256": "46047b175867aa8c337624f54502488f1e9689ebb967c900b30d960d0dfdf827"
+      },
+      "width": 1560,
+      "height": 1040
+    },
+    {
+      "id": "d2-142",
+      "title": "Mesa de abertura",
+      "category": "Abertura",
+      "alt": "Integrantes da mesa aplaudem diante do telão do III Encontro Nacional do CIAP.",
+      "featured": true,
+      "download": {
+        "file": "d2-142.jpg",
+        "bytes": 7915379,
+        "sha256": "e92b94a471d91d82326cc2a045d7e357487c85d87d75ce25e64e6b4c905f1017"
+      },
+      "width": 1560,
+      "height": 1040
+    },
+    {
+      "id": "d2-145",
+      "title": "Aplausos",
+      "category": "Abertura",
+      "alt": "Vista frontal do público aplaudindo no auditório.",
+      "featured": false,
+      "download": {
+        "file": "d2-145.jpg",
+        "bytes": 8086604,
+        "sha256": "71ce97c23203c8c4537af36c3189a56c58379f63d1f053dac211d1dab6d6aba0"
+      },
+      "width": 1560,
+      "height": 1040
+    },
+    {
+      "id": "d2-169",
+      "title": "À mesa",
+      "category": "Abertura",
+      "alt": "Participante de blusa vinho acompanha a cerimônia.",
+      "featured": false,
+      "download": {
+        "file": "d2-169.jpg",
+        "bytes": 3645899,
+        "sha256": "22d93ca0acc163f4619fe628546b469b6a2ba586daf1c1a528681780ec3cd3e8"
+      },
+      "width": 1385,
+      "height": 1560
+    },
+    {
+      "id": "d2-186",
+      "title": "Entre os convidados",
+      "category": "Abertura",
+      "alt": "Convidada de blazer claro sorri, sentada no centro da mesa.",
+      "featured": false,
+      "download": {
+        "file": "d2-186.jpg",
+        "bytes": 3256423,
+        "sha256": "a5ec72687c8613cae14469b754e10b97e057f0f0ebef5ea08da909f9bec31211"
+      },
+      "width": 1271,
+      "height": 1560
+    },
+    {
+      "id": "d2-226",
+      "title": "Palavra de abertura",
+      "category": "Abertura",
+      "alt": "Orador de terno cinza ergue a mão diante do telão azul.",
+      "featured": true,
+      "download": {
+        "file": "d2-226.jpg",
+        "bytes": 3193171,
+        "sha256": "854f5a76b093759c54f819a7eebee6816acda17103db70fb52796c94ed938cab"
+      },
+      "social": {
+        "file": "d2-226-social-4x5.jpg",
+        "bytes": 345387,
+        "sha256": "c2aac08da674082459f448ce31afb4fc4fb42d6666923371f7bd1f82d861bb0e"
+      },
+      "width": 1560,
+      "height": 1107
+    },
+    {
+      "id": "d2-231",
+      "title": "No púlpito",
+      "category": "Abertura",
+      "alt": "Orador fala ao microfone junto ao púlpito de madeira.",
+      "featured": false,
+      "download": {
+        "file": "d2-231.jpg",
+        "bytes": 3863441,
+        "sha256": "d9c69562b42196afda91d17ece67ace87c1def8f1efd7a4737ba161af3a81ffd"
+      },
+      "social": {
+        "file": "d2-231-social-4x5.jpg",
+        "bytes": 327661,
+        "sha256": "6edf114854298cf7100e4dfeaabdeba0ba00d97f3b2a872a3f824f6be2a11519"
+      },
+      "width": 1040,
+      "height": 1560
+    },
+    {
+      "id": "d2-251",
+      "title": "Fala de abertura",
+      "category": "Abertura",
+      "alt": "Oradora de blazer escuro gesticula durante a fala.",
+      "featured": true,
+      "download": {
+        "file": "d2-251.jpg",
+        "bytes": 3737243,
+        "sha256": "04281de3c75643d14dbbe43ad94b495c944ca37febf33c54077039bf95446c06"
+      },
+      "social": {
+        "file": "d2-251-social-4x5.jpg",
+        "bytes": 326976,
+        "sha256": "49e9dd3543932f46cf220652860f27be69717cd79aa25b4e053c804288655e28"
+      },
+      "width": 1560,
+      "height": 1040
+    },
+    {
+      "id": "d2-273",
+      "title": "Diante das bandeiras",
+      "category": "Abertura",
+      "alt": "Oradora ao microfone, com as bandeiras ao fundo.",
+      "featured": false,
+      "download": {
+        "file": "d2-273.jpg",
+        "bytes": 2989651,
+        "sha256": "e9db97263731a4c90ca8feeb4384cc5de2e6879f1755fc3062ac681a56d6bff5"
+      },
+      "social": {
+        "file": "d2-273-social-4x5.jpg",
+        "bytes": 241022,
+        "sha256": "92f88a6369f9dfa4d220656917d33714eff013c85f8a5a2c53c2f193757674b5"
+      },
+      "width": 1040,
+      "height": 1560
+    },
+    {
+      "id": "d2-280",
+      "title": "Saudação ao público",
+      "category": "Abertura",
+      "alt": "Orador de camisa preta se dirige à plateia diante das bandeiras.",
+      "featured": false,
+      "download": {
+        "file": "d2-280.jpg",
+        "bytes": 2185548,
+        "sha256": "30d36ec0e0715ab48f36579a9dda6ef4f220deb146d62b0776c8c792aa5bcd89"
+      },
+      "width": 1560,
+      "height": 1122
+    },
+    {
+      "id": "d2-306",
+      "title": "Na primeira fila",
+      "category": "Abertura",
+      "alt": "Convidado de terno azul acompanha a fala com a mão no queixo.",
+      "featured": false,
+      "download": {
+        "file": "d2-306.jpg",
+        "bytes": 3357081,
+        "sha256": "2e5d6cdb3bb0f3fcdf17f67611f972a5453b2ebe46ebcda3458dc1e8c143fd0f"
+      },
+      "width": 1560,
+      "height": 1121
+    },
+    {
+      "id": "d2-311",
+      "title": "O encontro em perspectiva",
+      "category": "Abertura",
+      "alt": "Vista do público, da mesa de abertura e da oradora no púlpito.",
+      "featured": true,
+      "download": {
+        "file": "d2-311.jpg",
+        "bytes": 3542272,
+        "sha256": "515a86430f3b55beb79c5c338ea2cf006797aa9c67bea1315ef070323a094990"
+      },
+      "width": 1560,
+      "height": 1004
+    },
+    {
+      "id": "d2-326",
+      "title": "A mesa e a tribuna",
+      "category": "Abertura",
+      "alt": "Convidada de blazer claro discursa ao lado do telão do encontro.",
+      "featured": false,
+      "download": {
+        "file": "d2-326.jpg",
+        "bytes": 2974813,
+        "sha256": "2dbaa5cb0192cfd96f975b4f6186a4bc1a2bfb93c676b0b1099bd9974ddc9751"
+      },
+      "width": 1560,
+      "height": 1014
+    },
+    {
+      "id": "d2-346",
+      "title": "Registro da cerimônia",
+      "category": "Abertura",
+      "alt": "Participante de óculos acompanha a cerimônia com o celular na mão.",
+      "featured": false,
+      "download": {
+        "file": "d2-346.jpg",
+        "bytes": 2749769,
+        "sha256": "7a04eb4453a158f4917fa62abe09e512d5dbcaa62d2741ffecb90b409e0286cd"
+      },
+      "social": {
+        "file": "d2-346-social-4x5.jpg",
+        "bytes": 268980,
+        "sha256": "d5f0df5aad30c9a7f063279570fa91fcd54bc754d937358c1a628a4520a90414"
+      },
+      "width": 1040,
+      "height": 1560
+    },
+    {
+      "id": "d2-365",
+      "title": "Por trás da câmera",
+      "category": "Abertura",
+      "alt": "Fotógrafo de camisa azul enquadra a cena no auditório.",
+      "featured": false,
+      "download": {
+        "file": "d2-365.jpg",
+        "bytes": 3054443,
+        "sha256": "5efe14d0781bec3cec2f3f9fb3f24ae1f8f6aa9b9c7d67c9840c454919a2a8b4"
+      },
+      "social": {
+        "file": "d2-365-social-4x5.jpg",
+        "bytes": 332152,
+        "sha256": "1f87aaa990523c2a612572b7e6910110e4da837bed1de5c733fcc54cb8525af2"
+      },
+      "width": 1560,
+      "height": 1191
+    },
+    {
+      "id": "d2-369",
+      "title": "Discurso na abertura",
+      "category": "Abertura",
+      "alt": "Oradora de blazer claro fala ao microfone, com a mesa ao fundo.",
+      "featured": true,
+      "download": {
+        "file": "d2-369.jpg",
+        "bytes": 3242599,
+        "sha256": "620536fdca94db75d47c403182f3847ec188fb2ecb5bd2d96601507df6a53771"
+      },
+      "social": {
+        "file": "d2-369-social-4x5.jpg",
+        "bytes": 300057,
+        "sha256": "ca0a13043f3c6bad4f32f1940a2d3caab10cc301649319786a6a51a5ad263419"
+      },
+      "width": 1560,
+      "height": 1040
+    },
+    {
+      "id": "d2-381",
+      "title": "Acompanhando a cerimônia",
+      "category": "Abertura",
+      "alt": "Participante de terno marrom observa o púlpito.",
+      "featured": false,
+      "download": {
+        "file": "d2-381.jpg",
+        "bytes": 3670708,
+        "sha256": "7adaa5b5684e25ba49dcd8d2a38b625d197ec9accb7c42008389e119e6f8b1c3"
+      },
+      "width": 1560,
+      "height": 1040
+    },
+    {
+      "id": "d2-340",
+      "title": "Fala na tribuna",
+      "category": "Abertura",
+      "alt": "Oradora de óculos se dirige ao público junto ao púlpito e às bandeiras.",
+      "featured": false,
+      "download": {
+        "file": "d2-340.jpg",
+        "bytes": 2415630,
+        "sha256": "930fda9e625606a142e7e0e384079d4568b26f717d004e5ad5e804da6ad51507"
+      },
+      "width": 1560,
+      "height": 1040
+    },
+    {
+      "id": "d2-411",
+      "title": "A fita azul",
+      "category": "Inauguração",
+      "alt": "Convidados reunidos junto à fita azul na entrada do espaço.",
+      "featured": false,
+      "download": {
+        "file": "d2-411.jpg",
+        "bytes": 2739497,
+        "sha256": "895ccd8055d84d7d3f5b463a04606d8066bc69d596ab99a0bb9e942c671006f5"
+      },
+      "width": 1560,
+      "height": 1155
+    },
+    {
+      "id": "d2-419",
+      "title": "Inauguração da sede do CIAP",
+      "category": "Inauguração",
+      "alt": "Convidados acompanham a abertura da fita azul diante das portas da sede do CIAP.",
+      "featured": true,
+      "download": {
+        "file": "d2-419.jpg",
+        "bytes": 4707554,
+        "sha256": "b06571b2dd9a3038e8c6a0cc8b0cc9a3e9e3aaa017fb27842c0237573a0c7a89"
+      },
+      "width": 1560,
+      "height": 636
+    },
+    {
+      "id": "d2-435",
+      "title": "Registro em grupo",
+      "category": "Encontros",
+      "alt": "Quatro participantes posam diante dos painéis com sacolas do CIAP.",
+      "featured": false,
+      "download": {
+        "file": "d2-435.jpg",
+        "bytes": 5354081,
+        "sha256": "02bc3c79090962473d1ce06a60cb23470687b8342014a1e505dd625836f575a6"
+      },
+      "width": 1560,
+      "height": 1251
+    },
+    {
+      "id": "d2-442",
+      "title": "Conversa no intervalo",
+      "category": "Encontros",
+      "alt": "Três participantes conversam ao lado da escada.",
+      "featured": false,
+      "download": {
+        "file": "d2-442.jpg",
+        "bytes": 4589234,
+        "sha256": "744893f0ee68e3dc9d212cd65bd9a1194e189c1dbf89ec8170bb906d55f94efc"
+      },
+      "width": 1560,
+      "height": 1040
+    },
+    {
+      "id": "d2-446",
+      "title": "No saguão",
+      "category": "Encontros",
+      "alt": "Duas participantes de óculos conversam no saguão iluminado.",
+      "featured": false,
+      "download": {
+        "file": "d2-446.jpg",
+        "bytes": 3876533,
+        "sha256": "d0b86eb0733e7ad0ac386f1cc35d4434acf4928d2b0989de52971e9500f4a6bd"
+      },
+      "width": 1560,
+      "height": 1040
+    },
+    {
+      "id": "d2-459",
+      "title": "Encontro na bancada",
+      "category": "Encontros",
+      "alt": "Convidada de blazer claro sorri junto à bancada.",
+      "featured": false,
+      "download": {
+        "file": "d2-459.jpg",
+        "bytes": 2665588,
+        "sha256": "19685a344dbdad5f165f171f5952c9a6c5af7ac82e6400fd7e301b60a5c6f275"
+      },
+      "width": 1560,
+      "height": 1234
+    },
+    {
+      "id": "d2-463",
+      "title": "Entre atividades",
+      "category": "Encontros",
+      "alt": "Participante de óculos sorri junto à janela.",
+      "featured": false,
+      "download": {
+        "file": "d2-463.jpg",
+        "bytes": 4580243,
+        "sha256": "3dbe0c4385c35f1654f98ce2bb09e62af4d5db16b7ee74b13c311c9809cb4e9e"
+      },
+      "social": {
+        "file": "d2-463-social-4x5.jpg",
+        "bytes": 430014,
+        "sha256": "d0db61572b57668f7dcf4ca708214ec9a96f9b613bfbbf0c4b8ea2420d085f7f"
+      },
+      "width": 880,
+      "height": 1560
+    },
+    {
+      "id": "d2-476",
+      "title": "Lembrança do encontro",
+      "category": "Encontros",
+      "alt": "Três convidados diante do telão, com uma caixa de madeira amarrada com barbante.",
+      "featured": true,
+      "download": {
+        "file": "d2-476.jpg",
+        "bytes": 5271833,
+        "sha256": "fb8f510737d4fd3c5b6e78ecde10753f9f241c0cd0617a2e695c41606add0922"
+      },
+      "width": 1560,
+      "height": 1080
+    },
+    {
+      "id": "d2-496",
+      "title": "A palavra aos convidados",
+      "category": "Encontros",
+      "alt": "Convidado de terno cinza gesticula ao lado de outros dois participantes.",
+      "featured": false,
+      "download": {
+        "file": "d2-496.jpg",
+        "bytes": 7160796,
+        "sha256": "1d88e22042fc66ddeada01646abfda6d69d9de37234e748d2ef07f3bcbea2ecd"
+      },
+      "width": 1560,
+      "height": 1060
+    },
+    {
+      "id": "d2-511",
+      "title": "Retrato dos convidados",
+      "category": "Encontros",
+      "alt": "Três convidados posam juntos diante do telão do encontro.",
+      "featured": false,
+      "download": {
+        "file": "d2-511.jpg",
+        "bytes": 4520771,
+        "sha256": "d89b3b751f4f64815d173815ed773aedc1e88324bd6a15a285ea48e089f911ef"
+      },
+      "width": 1560,
+      "height": 1033
+    },
+    {
+      "id": "d2-526",
+      "title": "Retrato em grupo",
+      "category": "Encontros",
+      "alt": "Quatro participantes posam diante da identidade visual do CIAP.",
+      "featured": true,
+      "download": {
+        "file": "d2-526.jpg",
+        "bytes": 4868958,
+        "sha256": "4e7a610d05712d3c2a26945cff5a3861447ce97c3b8e6d8e0c0ee2ad1c58eada"
+      },
+      "width": 1560,
+      "height": 985
+    },
+    {
+      "id": "d2-542",
+      "title": "Abertura da mesa-redonda",
+      "category": "Mesa-redonda",
+      "alt": "Participante de camiseta preta fala ao microfone ao lado de uma convidada.",
+      "featured": true,
+      "download": {
+        "file": "d2-542.jpg",
+        "bytes": 4336844,
+        "sha256": "2f9e48c533db22d605980d8c01b1e4d9dcbba9ce1c8a7d3831338af42fd52995"
+      },
+      "width": 1560,
+      "height": 1040
+    },
+    {
+      "id": "d2-548",
+      "title": "Escuta na mesa",
+      "category": "Mesa-redonda",
+      "alt": "Integrante de camisa preta acompanha a discussão.",
+      "featured": false,
+      "download": {
+        "file": "d2-548.jpg",
+        "bytes": 3253106,
+        "sha256": "2472b16d80f874be5e68179cf4eb5f9a660a0a06287fa8d8e45b1f1b018100b1"
+      },
+      "width": 1560,
+      "height": 1255
+    },
+    {
+      "id": "d2-563",
+      "title": "Acompanhando o debate",
+      "category": "Mesa-redonda",
+      "alt": "Convidada de blusa azul sentada à mesa, com o telão ao fundo.",
+      "featured": false,
+      "download": {
+        "file": "d2-563.jpg",
+        "bytes": 2568651,
+        "sha256": "70f0b5dd2873f4e20944416b6fddb38ac406f54c6268316bd628c7a567094971"
+      },
+      "width": 1560,
+      "height": 1336
+    },
+    {
+      "id": "d2-566",
+      "title": "Uma questão em pauta",
+      "category": "Mesa-redonda",
+      "alt": "Integrante da mesa gesticula com a mão aberta enquanto fala.",
+      "featured": false,
+      "download": {
+        "file": "d2-566.jpg",
+        "bytes": 3287101,
+        "sha256": "2171e9c50e7b3a16c03fb6aed9fab9ef0f0cee2d648cd3549cb6c523f56217ac"
+      },
+      "social": {
+        "file": "d2-566-social-4x5.jpg",
+        "bytes": 292207,
+        "sha256": "a1a5bb1e0054a0e0d0b851ad2d3a9667ffc4bb0a9f9f0e20ab84d40a77d6d96a"
+      },
+      "width": 1560,
+      "height": 1040
+    },
+    {
+      "id": "d2-590",
+      "title": "Na plateia",
+      "category": "Plateia",
+      "alt": "Participante de óculos e camisa clara acompanha a mesa-redonda.",
+      "featured": false,
+      "download": {
+        "file": "d2-590.jpg",
+        "bytes": 4512417,
+        "sha256": "678016007de0c2045862c0ceabb13fe89908d3d055076ad976410b65edd61289"
+      },
+      "width": 1560,
+      "height": 1040
+    },
+    {
+      "id": "d2-592",
+      "title": "Atenção ao debate",
+      "category": "Plateia",
+      "alt": "Participante de camisa branca acompanha as falas com as mãos unidas.",
+      "featured": false,
+      "download": {
+        "file": "d2-592.jpg",
+        "bytes": 3437350,
+        "sha256": "83512fd3e77522e99617a1c2753685cc3202fec023b6ab526df2bf0d714ae1ba"
+      },
+      "width": 1040,
+      "height": 1560
+    },
+    {
+      "id": "d2-616",
+      "title": "Reação na plateia",
+      "category": "Plateia",
+      "alt": "Participante de blazer claro sorri entre as fileiras de cadeiras.",
+      "featured": false,
+      "download": {
+        "file": "d2-616.jpg",
+        "bytes": 2523022,
+        "sha256": "ebc439a8b9f59acee757b94c0b233eb66c82b68f37a5f5731ef0d0102d21deab"
+      },
+      "width": 1560,
+      "height": 1229
+    },
+    {
+      "id": "d2-641",
+      "title": "Equipe na plateia",
+      "category": "Plateia",
+      "alt": "Participantes sorriem diante da marca do CIAP na parede.",
+      "featured": true,
+      "download": {
+        "file": "d2-641.jpg",
+        "bytes": 4706072,
+        "sha256": "3bc5d33fdaf0c10bb07fa5466d174f408540af4c50ab2d7bc1c216629c89daaa"
+      },
+      "width": 1560,
+      "height": 1184
+    },
+    {
+      "id": "d2-658",
+      "title": "Entre as fileiras",
+      "category": "Plateia",
+      "alt": "Participante de camiseta preta acompanha a atividade.",
+      "featured": false,
+      "download": {
+        "file": "d2-658.jpg",
+        "bytes": 3740065,
+        "sha256": "58ad5e4680d70b7794ea369b7babf1a5a84ae20abc50eb4d4e8e8598f312a948"
+      },
+      "width": 1560,
+      "height": 1204
+    },
+    {
+      "id": "d2-678",
+      "title": "Equipe do encontro",
+      "category": "Plateia",
+      "alt": "Participante de camiseta azul do CIAP na plateia.",
+      "featured": false,
+      "download": {
+        "file": "d2-678.jpg",
+        "bytes": 3268356,
+        "sha256": "d55964543066391fa7d2082ad42780667026793ef104434d94e2206f092520ba"
+      },
+      "width": 1560,
+      "height": 1324
+    },
+    {
+      "id": "d2-701",
+      "title": "Vista da mesa",
+      "category": "Plateia",
+      "alt": "Plateia vista por trás dos integrantes da mesa-redonda.",
+      "featured": false,
+      "download": {
+        "file": "d2-701.jpg",
+        "bytes": 6905619,
+        "sha256": "187643b25b442315f8245a889cc0bee3a4805b310fca9ed860756ad08e47a7e8"
+      },
+      "width": 1560,
+      "height": 1040
+    },
+    {
+      "id": "d2-726",
+      "title": "Infraestrutura de pesquisa",
+      "category": "Apresentação",
+      "alt": "Palestrante de terno azul aponta para o slide sobre capacidade de processamento.",
+      "featured": true,
+      "download": {
+        "file": "d2-726.jpg",
+        "bytes": 3693522,
+        "sha256": "092618139d5422017bee0d2617aa41b18231aabe7932d99e8ef6543f4f72ccb2"
+      },
+      "width": 1560,
+      "height": 1111
+    },
+    {
+      "id": "d2-741",
+      "title": "Conexões de alta velocidade",
+      "category": "Apresentação",
+      "alt": "Palestrante comenta as redes de conexão para supercomputação.",
+      "featured": false,
+      "download": {
+        "file": "d2-741.jpg",
+        "bytes": 3242163,
+        "sha256": "be34beda7573c5f2edc263cdb44f2eccebf0016af242261fb51b23f6af59c4dd"
+      },
+      "width": 1560,
+      "height": 1024
+    },
+    {
+      "id": "d2-746",
+      "title": "Software para IA",
+      "category": "Apresentação",
+      "alt": "Convidada acompanha a apresentação sobre desenvolvimento de software para inteligência artificial.",
+      "featured": false,
+      "download": {
+        "file": "d2-746.jpg",
+        "bytes": 6833822,
+        "sha256": "f55e9338accb55ad3a058f15dad9ad3cd9157224801fa3311cc12d0220deb68b"
+      },
+      "width": 1560,
+      "height": 1040
+    },
+    {
+      "id": "d2-749",
+      "title": "Inteligência artificial e políticas públicas",
+      "category": "Mesa-redonda",
+      "alt": "Três integrantes à mesa diante do título da discussão sobre inteligência artificial.",
+      "featured": true,
+      "download": {
+        "file": "d2-749.jpg",
+        "bytes": 6114040,
+        "sha256": "311f3113af4137901cb14914d90385be101d25b5ab82782cdaf61e2a30b6fa0a"
+      },
+      "width": 1560,
+      "height": 1040
+    },
+    {
+      "id": "d2-752",
+      "title": "À direita da mesa",
+      "category": "Mesa-redonda",
+      "alt": "Integrante de camisa escura junto ao telão azul.",
+      "featured": false,
+      "download": {
+        "file": "d2-752.jpg",
+        "bytes": 2849542,
+        "sha256": "c81b72fe17d9395f67e67bb5792eff17e8c440874075ac578b1b8e975b02415d"
+      },
+      "width": 1560,
+      "height": 1305
+    },
+    {
+      "id": "d2-765",
+      "title": "A palavra na mesa",
+      "category": "Debate",
+      "alt": "Participante de blusa azul gesticula enquanto segura o microfone.",
+      "featured": false,
+      "download": {
+        "file": "d2-765.jpg",
+        "bytes": 2433182,
+        "sha256": "460847363bd2118166a2cc4bb67bd857234764351b6dae720f998619ff6ceb90"
+      },
+      "social": {
+        "file": "d2-765-social-4x5.jpg",
+        "bytes": 365282,
+        "sha256": "9aaac9957f5cef67933e879476eb02346cac6db3df29bc5349fd87f01ff6fbee"
+      },
+      "width": 1560,
+      "height": 998
+    },
+    {
+      "id": "d2-783",
+      "title": "Diálogo entre participantes",
+      "category": "Debate",
+      "alt": "Convidada de blusa azul fala ao lado de um integrante da mesa.",
+      "featured": true,
+      "download": {
+        "file": "d2-783.jpg",
+        "bytes": 3251751,
+        "sha256": "a189ca23db160f9903e7ebfb030727383666775b2c3ac8a789544249504ed235"
+      },
+      "width": 1560,
+      "height": 982
+    },
+    {
+      "id": "d2-861",
+      "title": "Pergunta da plateia",
+      "category": "Debate",
+      "alt": "Participante de camisa listrada fala ao microfone junto à janela.",
+      "featured": true,
+      "download": {
+        "file": "d2-861.jpg",
+        "bytes": 2703133,
+        "sha256": "cb1392db42a58d3a8f8e43f4ba9fba07814d1e68d8b42b1736ff200eb9f93ede"
+      },
+      "social": {
+        "file": "d2-861-social-4x5.jpg",
+        "bytes": 393816,
+        "sha256": "3905014009b5555d6e7ef94eda29cceb3e698676fc6d3ae1a47b3ef14d883df6"
+      },
+      "width": 1560,
+      "height": 1498
+    }
+  ],
+  "zips": [
+    {
+      "label": "Galeria completa em alta",
+      "count": 60,
+      "file": "fotos-dia-2-alta.zip",
+      "bytes": 261916097,
+      "sha256": "28022a620c7aeb89e2758e6261a9ec56132e7a5620e754035664c18504629438"
+    },
+    {
+      "label": "Destaques em alta",
+      "count": 15,
+      "file": "destaques-dia-2-alta.zip",
+      "bytes": 68563819,
+      "sha256": "29009d436baa599976c24e07a40608decae00d37e8fb9dd9d1ac987bf22dd543"
+    },
+    {
+      "label": "Cortes para redes · 4:5",
+      "count": 15,
+      "file": "fotos-dia-2-social.zip",
+      "bytes": 5559474,
+      "sha256": "46a0fea8496cd68f027c4535bd7c5d2a19fc6408bb3f3d98df7119229a226602"
+    }
+  ]
+}

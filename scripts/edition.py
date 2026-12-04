@@ -65,10 +65,12 @@ def photos(include_zips, only_zips):
     return result
 
 
-def videos():
+def videos(skip):
     directory = WORKSPACE / '02_VIDEO' / '05_exports' / 'midia'
     result = []
     for marker in sorted(directory.glob('v[01][0-9]-*x*.json')):
+        if marker.stem.split('-', 1)[0] in skip:
+            continue
         group = json.loads(marker.read_text(encoding='utf-8-sig'))
         if 'arquivos' not in group or len(group['arquivos']) != 4:
             raise ValueError(f'Marcador de renderização inválido: {marker.name}')
@@ -116,6 +118,7 @@ def main():
     zip_options = parser.add_mutually_exclusive_group()
     zip_options.add_argument('--without-zips', action='store_true')
     zip_options.add_argument('--only-zips', action='store_true')
+    parser.add_argument('--skip-video', action='append', default=[])
     args = parser.parse_args()
     release = get_release()
     remote = get_assets(release)
@@ -133,7 +136,7 @@ def main():
 
     if not release['draft']:
         raise RuntimeError('O envio desta automação exige release em rascunho.')
-    local = photos(not args.without_zips, args.only_zips) if args.mode == 'photos' else videos()
+    local = photos(not args.without_zips, args.only_zips) if args.mode == 'photos' else videos(set(args.skip_video))
     pending = [item for item in local if not matches(remote.get(item['file'], {}), item)]
     if pending:
         batches = [pending[index:index + 4] for index in range(0, len(pending), 4)]

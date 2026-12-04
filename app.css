@@ -214,8 +214,10 @@ button {
 .top-nav a {
   display: flex;
   align-items: center;
+  justify-content: center;
   gap: 4px;
   min-height: 44px;
+  min-width: 44px;
   font-size: 0.88rem;
   font-weight: 730;
   white-space: nowrap;
@@ -818,6 +820,7 @@ button {
   display: inline-flex;
   align-items: center;
   min-height: 44px;
+  min-width: 44px;
   font-weight: 710;
 }
 .piece-head {
@@ -1335,6 +1338,18 @@ button {
   }
   .hero h1 {
     font-size: 11.7vw;
+  }
+}
+@media (max-width: 325px) {
+  .top-inner {
+    grid-template-columns: 1fr auto;
+    padding-top: 4px;
+    gap: 0 8px;
+  }
+  .top-nav {
+    grid-column: 1/-1;
+    justify-content: space-between;
+    grid-row: 2;
   }
 }
 @media (prefers-reduced-motion: reduce) {

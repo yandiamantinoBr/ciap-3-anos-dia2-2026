@@ -4,7 +4,7 @@ import argparse
 import json
 from pathlib import Path
 
-from PIL import Image, ImageDraw, ImageFont, ImageOps
+from PIL import Image, ImageDraw, ImageFilter, ImageFont, ImageOps
 
 
 BLANC = '#f7f4ea'
@@ -56,13 +56,13 @@ def social_card(card, target, bold, regular):
         return
     # Preserve footage in its native orientation on video cards.
     if card.get('format') == '9x16':
-        faded = ImageOps.fit(photo, (670, 630), method=Image.Resampling.LANCZOS)
+        faded = ImageOps.fit(photo, (670, 630), method=Image.Resampling.LANCZOS).filter(ImageFilter.GaussianBlur(24))
         faded = Image.blend(faded, Image.new('RGB', faded.size, DARK), 0.68)
         canvas.paste(faded, (530, 0))
         contained = ImageOps.contain(photo, (647, 630), method=Image.Resampling.LANCZOS)
         canvas.paste(contained, (865 - contained.width // 2, (630 - contained.height) // 2))
     elif card.get('format') == '16x9':
-        faded = ImageOps.fit(photo, (670, 630), method=Image.Resampling.LANCZOS)
+        faded = ImageOps.fit(photo, (670, 630), method=Image.Resampling.LANCZOS).filter(ImageFilter.GaussianBlur(24))
         faded = Image.blend(faded, Image.new('RGB', faded.size, DARK), 0.66)
         canvas.paste(faded, (530, 0))
         contained = ImageOps.contain(photo, (670, 630), method=Image.Resampling.LANCZOS)
