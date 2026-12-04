@@ -51,6 +51,7 @@
       { "name": "GitHub", "url": "https://github.com/yandiamantinoBr" }
     ]
   },
+  "music": { "title": "Trilhas de Liborio Conti", "url": "https://www.no-copyright-music.com/license/" },
   "vozes": {
     "title": "Vozes da Gestão Pública",
     "url": "https://vgp-site.vercel.app/",

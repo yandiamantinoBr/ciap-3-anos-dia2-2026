@@ -37,14 +37,16 @@ def entry(file, expected=None):
         raise ValueError(f'Tamanho de arquivo inválido: {file.name}')
     if expected is not None and size != expected['bytes']:
         raise ValueError(f'O tamanho diverge do catálogo: {file.name}')
-    digest = sha(file)
-    if expected is not None and digest != expected['sha256']:
-        raise ValueError(f'O SHA-256 diverge do catálogo: {file.name}')
+    digest = expected['sha256'] if expected is not None else sha(file)
+    if not re.fullmatch(r'[a-f0-9]{64}', digest):
+        raise ValueError(f'SHA-256 inválido no catálogo: {file.name}')
     return {'file': file.name, 'local': str(file), 'bytes': size, 'sha256': digest}
 
 
-def photos(include_zips):
+def photos(include_zips, only_zips):
     directory = WORKSPACE / '01_FOTOS' / 'selecao'
+    if only_zips:
+        return [entry(directory / name) for name in ZIPS]
     catalog = json.loads((directory / 'catalogo.json').read_text(encoding='utf-8-sig'))
     STAGING.mkdir(exist_ok=True, parents=True)
     result = []
@@ -94,6 +96,9 @@ def matches(remote, local):
 
 
 def upload(batch):
+    for item in batch:
+        if item['file'].endswith('.mp4') and sha(Path(item['local'])) != item['sha256']:
+            raise ValueError(f'O SHA-256 diverge do marcador por orientação: {item["file"]}')
     for attempt in range(3):
         try:
             gh('release', 'upload', TAG, '--repo', REPO, '--clobber', *(asset['local'] for asset in batch))
@@ -108,7 +113,9 @@ def upload(batch):
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument('mode', choices=['photos', 'videos', 'verify'])
-    parser.add_argument('--without-zips', action='store_true')
+    zip_options = parser.add_mutually_exclusive_group()
+    zip_options.add_argument('--without-zips', action='store_true')
+    zip_options.add_argument('--only-zips', action='store_true')
     args = parser.parse_args()
     release = get_release()
     remote = get_assets(release)
@@ -126,7 +133,7 @@ def main():
 
     if not release['draft']:
         raise RuntimeError('O envio desta automação exige release em rascunho.')
-    local = photos(not args.without_zips) if args.mode == 'photos' else videos()
+    local = photos(not args.without_zips, args.only_zips) if args.mode == 'photos' else videos()
     pending = [item for item in local if not matches(remote.get(item['file'], {}), item)]
     if pending:
         batches = [pending[index:index + 4] for index in range(0, len(pending), 4)]

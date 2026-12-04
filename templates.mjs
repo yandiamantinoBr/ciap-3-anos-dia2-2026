@@ -59,7 +59,7 @@ function footer(site) {
   return `<footer class="footer"><div class="wrap">
     <div class="footer-grid"><div class="footer-title"><a href="/">${xml(site.title)}</a><p>III Encontro Nacional do CIAP/UFG</p></div>
     ${site.institutions.map(group => `<div class="footer-group"><a class="footer-name" href="${xml(group.url)}" ${external}>${xml(group.name)} ${icon('external')}</a>${links(group)}</div>`).join('')}
-    <div class="footer-group"><p class="footer-name">${xml(site.creator.name)}</p><p>Captação, edição e desenvolvimento</p>${links(site.creator)}</div></div>
+    <div class="footer-group"><p class="footer-name">${xml(site.creator.name)}</p><p>Captação, edição e desenvolvimento</p>${links(site.creator)}<a class="music-credit" href="${xml(site.music.url)}" ${external}>${xml(site.music.title)} ${icon('external')}</a></div></div>
     <div class="footer-end"><span><time datetime="${xml(site.heroDateIso)}">${xml(site.heroDate)}</time> · Goiânia, GO</span><a href="${xml(site.vozes.url)}" ${external}>${xml(site.vozes.title)} ${icon('external')}</a></div>
   </div></footer>`;
 }
@@ -91,7 +91,7 @@ function page(site, meta, body, state = {}) {
 function filmCard(video, lead = false) {
   return `<article class="film-card${lead ? ' film-lead' : ''}" data-category="${xml(video.category)}">
     <a class="film-link" href="${xml(videoRoute(video))}">
-      <div class="film-image">${image(posterPath(video, defaultVariant), '', `width="1280" height="720" ${lead ? 'loading="eager"' : 'loading="lazy"'} decoding="async"`)}
+      <div class="film-image">${image(posterPath(video, { ...defaultVariant, caption: 'sem-legendas' }), '', `width="1280" height="720" ${lead ? 'loading="eager"' : 'loading="lazy"'} decoding="async"`)}
         <span class="play" aria-hidden="true">${icon('play')}</span><span class="film-time" aria-label="Duração ${durationLabel(video.duration)}">${durationLabel(video.duration)}</span>
       </div>
       <div class="film-text"><p class="eyebrow">${xml(video.category)}</p><h3>${xml(video.title)}</h3>${lead ? `<p class="summary">${xml(video.description)}</p>` : ''}<span class="film-arrow" aria-hidden="true">${icon('arrow')}</span></div>
@@ -176,7 +176,7 @@ export function home(site, catalog) {
     <div class="more-row"><button class="btn btn-outline" type="button" data-more-photos hidden>Mostrar mais fotos ${icon('arrow')}</button></div>
   </div></section>${related(site)}${lightbox(site)}`;
   return page(site, { title: site.title, route: '/', description: site.description, art: '/assets/social/capa.jpg', artAlt: catalog.cover.alt }, body,
-    { page: 'home', photos: catalog.photos.map(photo => photoState(site, photo)) });
+    { page: 'home', origin: site.origin, photos: catalog.photos.map(photo => photoState(site, photo)) });
 }
 
 function variantState(site, video, variant) {
@@ -209,6 +209,7 @@ export function videoPage(site, catalog, video, variant) {
   const selectedIndex = catalog.videos.findIndex(item => item.id === video.id);
   const next = [...catalog.videos.slice(selectedIndex + 1), ...catalog.videos.slice(0, selectedIndex)].slice(0, 3);
   const all = variants.map(value => variantState(site, video, value));
+  const alternate = all.find(item => item.format === current.format && item.caption === current.caption && item.quality !== current.quality);
   const track = current.caption === 'sem-legendas' ? `<track kind="captions" src="${captionPath(video, 'vtt')}" srclang="pt-BR" label="Português (Brasil)">` : '';
   const credits = video.credit ? `<p class="video-credits">${xml(video.credit)}</p>` : '';
   const body = `<div class="wrap page-body">
@@ -221,6 +222,7 @@ export function videoPage(site, catalog, video, variant) {
       <section class="video-options" aria-labelledby="options-title"><h2 id="options-title">Versões do vídeo</h2>${choices(video, current)}
         <p class="variant-description" data-variant-description>${xml(current.description)}</p>
         <a class="btn btn-primary download-video" data-video-download href="${xml(current.download)}" download="${xml(current.file)}">${icon('download')} <span>Baixar MP4 · ${current.bytesLabel}</span></a>
+        <a class="alternate-download" data-alternate-download href="${xml(alternate.download)}" download="${xml(alternate.file)}">${icon('download')} <span>${alternate.quality === 'hd' ? 'Baixar Full HD' : 'Baixar leve para WhatsApp'} · ${alternate.bytesLabel}</span></a>
         <div class="subtitle-links"><p>Arquivos de legenda</p><a href="${captionPath(video, 'vtt')}" download>WebVTT</a><a href="${captionPath(video, 'srt')}" download>SRT</a></div>
         <h2 class="share-heading">Compartilhar</h2>${shareActions(site, video, current.route, { file: true })}
       </section>
@@ -233,7 +235,7 @@ export function videoPage(site, catalog, video, variant) {
     width: current.width, height: current.height, seconds: video.duration, inLanguage: 'pt-BR' };
   return page(site, { title, description, route, art: variant ? socialImage(video.id, variant) : `/assets/social/${video.id}.jpg`,
     artAlt: `${video.title} · ${site.focus}${variant ? ` · ${current.description}` : ''}`, ogType: 'video.other', structured }, body,
-  { page: 'video', title: video.title, current, track: captionPath(video, 'vtt'), variants: all });
+  { page: 'video', title: video.title, origin: site.origin, current, track: captionPath(video, 'vtt'), variants: all });
 }
 
 export function photograph(site, catalog, photo) {

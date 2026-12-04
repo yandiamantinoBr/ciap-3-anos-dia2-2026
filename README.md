@@ -15,3 +15,5 @@ O catálogo público e as imagens são preparados a partir das entregas de foto 
 `python scripts/edition.py photos` e `python scripts/edition.py videos` enviam os lotes revisados para o rascunho com `gh`. `python scripts/edition.py verify` compara toda a edição com o inventário do projeto, por nome, tamanho e SHA-256. A preparação local com clipes de prévia usa `--preview` nos dois comandos Node. O build de produção recusa um catálogo de prévia.
 
 Captação, edição e desenvolvimento por [Yan Diamantino](https://github.com/yandiamantinoBr). [CIAP/UFG](https://ciap.org.br/) · [Vozes da Gestão Pública](https://vgp-site.vercel.app/).
+
+Trilhas de Liborio Conti. [Licença de uso](https://www.no-copyright-music.com/license/).

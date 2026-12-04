@@ -1,6 +1,6 @@
 import { createHash } from 'node:crypto';
 import { createReadStream, createWriteStream } from 'node:fs';
-import { cp, mkdir, readFile, rename, rm, stat, writeFile } from 'node:fs/promises';
+import { cp, mkdir, readFile, readdir, rename, rm, stat, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import { Readable } from 'node:stream';
 import { pipeline } from 'node:stream/promises';
@@ -9,7 +9,7 @@ import { captions, formats, variants, videoRoute } from './media-contract.mjs';
 import { home, notFound, photograph, photoRoute, videoPage } from './templates.mjs';
 
 const root = fileURLToPath(new URL('./', import.meta.url));
-const dist = path.join(root, 'dist');
+const dist = path.resolve(process.env.BUILD_OUTPUT_DIR || path.join(root, 'dist'));
 const preview = process.argv.includes('--preview');
 const read = async file => JSON.parse(await readFile(path.join(root, file), 'utf8'));
 const site = await read('site.json');
@@ -22,8 +22,17 @@ if (new Set(media.map(asset => asset.file)).size !== media.length) throw new Err
 const outMedia = path.join(dist, 'media');
 const outAssets = path.join(dist, 'assets');
 await mkdir(outMedia, { recursive: true });
-for (const folder of ['assets', 'videos', 'fotos']) await rm(path.join(dist, folder), { recursive: true, force: true });
-await cp(path.join(root, 'assets'), outAssets, { recursive: true, filter: source => !['.dimensions.json', 'desktop.ini', 'thumbs.db', '.ds_store'].includes(path.basename(source).toLowerCase()) });
+await cp(path.join(root, 'assets'), outAssets, {
+  recursive: true,
+  preserveTimestamps: true,
+  async filter(source, target) {
+    if (['.dimensions.json', 'desktop.ini', 'thumbs.db', '.ds_store'].includes(path.basename(source).toLowerCase())) return false;
+    const existing = await stat(target).catch(() => null);
+    if (!existing?.isFile()) return true;
+    const input = await stat(source);
+    return input.size !== existing.size || Math.abs(input.mtimeMs - existing.mtimeMs) > 1;
+  },
+});
 for (const filename of ['app.css', 'app.js']) await cp(path.join(root, filename), path.join(dist, filename));
 
 async function checksum(filename) {
@@ -72,24 +81,45 @@ const routes = new Set();
 async function emit(route, body) {
   if (!/^\/(?:[a-z0-9/-]*\/)?$|^\/404\.html$/.test(route) || routes.has(route)) throw new Error(`Rota inválida ou repetida: ${route}`);
   if (/(?:drive\.google\.com|\/My Drive\/|C:\\Users\\|file:\/\/\/)/i.test(body)) throw new Error(`Campo privado na rota ${route}`);
+  routes.add(route);
   const file = path.join(dist, route, ...(route.endsWith('/') ? ['index.html'] : []));
   await mkdir(path.dirname(file), { recursive: true });
   await writeFile(file, body);
-  routes.add(route);
 }
 
-await emit('/', home(site, catalog));
+const pendingPages = [['/', home(site, catalog)]];
 for (const video of catalog.videos) {
-  await emit(videoRoute(video), videoPage(site, catalog, video));
-  for (const variant of variants) await emit(videoRoute(video, variant), videoPage(site, catalog, video, variant));
+  pendingPages.push([videoRoute(video), videoPage(site, catalog, video)]);
+  for (const variant of variants) pendingPages.push([videoRoute(video, variant), videoPage(site, catalog, video, variant)]);
   for (const [format, formatData] of Object.entries(formats)) {
     for (const caption of Object.keys(captions)) {
-      await emit(`${videoRoute(video)}${formatData.path}/${caption}/`, videoPage(site, catalog, video, { format, caption, quality: 'leve' }));
+      pendingPages.push([`${videoRoute(video)}${formatData.path}/${caption}/`, videoPage(site, catalog, video, { format, caption, quality: 'leve' })]);
     }
   }
 }
-for (const photo of catalog.photos) await emit(photoRoute(photo), photograph(site, catalog, photo));
-await emit('/404.html', notFound(site));
+for (const photo of catalog.photos) pendingPages.push([photoRoute(photo), photograph(site, catalog, photo)]);
+pendingPages.push(['/404.html', notFound(site)]);
+for (let index = 0; index < pendingPages.length; index += 8) {
+  await Promise.all(pendingPages.slice(index, index + 8).map(([route, body]) => emit(route, body)));
+}
+
+for (const dir of ['fotos', 'videos']) {
+  const directory = path.join(dist, dir);
+  const files = await readdir(directory, { recursive: true });
+  for (const file of files) {
+    if (path.basename(file) !== 'index.html') continue;
+    const route = `/${dir}/${path.dirname(file).split(path.sep).join('/')}/`;
+    if (!routes.has(route)) await rm(path.join(directory, file), { force: true });
+  }
+}
+for (const dir of ['galeria', 'miniaturas', 'social', 'legendas', 'filmes']) {
+  const target = path.join(outAssets, dir);
+  const source = path.join(root, 'assets', dir);
+  const keep = new Set(await readdir(source));
+  for (const file of await readdir(target)) {
+    if (!keep.has(file) && /\.(?:jpe?g|webp|srt|vtt)$/i.test(file)) await rm(path.join(target, file), { force: true });
+  }
+}
 
 const indexable = [...routes].filter(route => route === '/' || /^\/(?:videos|fotos)\/[a-z0-9-]+\/$/.test(route));
 await writeFile(path.join(dist, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${indexable.map(route => `<url><loc>${site.origin}${route}</loc></url>`).join('')}</urlset>`);

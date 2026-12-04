@@ -134,7 +134,7 @@
     const next = find('[data-lightbox-next]', lightbox);
     let photoIndex = 0;
     let returningFocus = null;
-    const sharing = shareLink(lightbox, () => ({ title: visiblePhotos[photoIndex].title, url: new URL(visiblePhotos[photoIndex].url, location.origin).href }));
+    const sharing = shareLink(lightbox, () => ({ title: visiblePhotos[photoIndex].title, url: new URL(visiblePhotos[photoIndex].url, state.origin).href }));
 
     function paintPhoto() {
       const photo = visiblePhotos[photoIndex];
@@ -180,7 +180,7 @@
   }
 
   if (state.page === 'photo') {
-    shareLink(find('.photo-page-actions'), () => ({ title: state.title, url: new URL(location.pathname, location.origin).href }));
+    shareLink(find('.photo-page-actions'), () => ({ title: state.title, url: state.url }));
   }
 
   if (state.page === 'video') {
@@ -188,6 +188,7 @@
     const video = find('video', player);
     const options = find('.video-options');
     const download = find('[data-video-download]');
+    const alternateDownload = find('[data-alternate-download]');
     const description = find('[data-variant-description]');
     const playerStatus = find('[data-player-status]');
     const fileShare = find('[data-share-file]');
@@ -198,7 +199,7 @@
     let pending;
     let seekAfterLoad = 0;
     let resumeAfterLoad = false;
-    const sharing = shareLink(options, () => ({ title: state.title, url: new URL(current.route, location.origin).href }));
+    const sharing = shareLink(options, () => ({ title: state.title, url: new URL(current.route, state.origin).href }));
 
     function updateFileSupport() {
       let supported = false;
@@ -218,6 +219,8 @@
         seekAfterLoad = Number.isFinite(video.currentTime) ? video.currentTime : 0;
         resumeAfterLoad = !video.paused;
         video.pause();
+        video.removeAttribute('src');
+        player.classList.toggle('player-vertical', next.format === '9x16');
         video.poster = next.poster;
         video.src = next.play;
         find('track', video)?.remove();
@@ -226,7 +229,6 @@
           Object.assign(track, { kind: 'captions', src: state.track, srclang: 'pt-BR', label: 'Português (Brasil)' });
           video.append(track);
         }
-        player.classList.toggle('player-vertical', next.format === '9x16');
         playerStatus.textContent = '';
         video.load();
       }
@@ -243,6 +245,10 @@
       download.href = current.download;
       download.download = current.file;
       find('span', download).textContent = `Baixar MP4 · ${current.bytesLabel}`;
+      const alternate = findVariant(current, 'quality', current.quality === 'hd' ? 'leve' : 'hd');
+      alternateDownload.href = alternate.download;
+      alternateDownload.download = alternate.file;
+      find('span', alternateDownload).textContent = `${alternate.quality === 'hd' ? 'Baixar Full HD' : 'Baixar leve para WhatsApp'} · ${alternate.bytesLabel}`;
       description.textContent = current.description;
       choices.forEach(choice => {
         const { optionKind, optionValue } = choice.dataset;
