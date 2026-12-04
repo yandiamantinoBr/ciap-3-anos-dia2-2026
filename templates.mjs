@@ -51,7 +51,7 @@ function header(site) {
       ${image(site.logos.ufgDark, '', 'class="logo logo-ufg logo-dark" width="58" height="37"')}
     </a>
     <nav class="top-nav" aria-label="Navegação principal">
-      <a href="/#videos">Vídeos</a><a href="/#fotos">Fotos</a><a class="day-one" href="${xml(site.related[0].url)}">Dia 1 ${icon('external')}</a>
+      <a href="/#videos">Vídeos</a><a href="/#fotos">Fotos</a><a class="nav-cross-day" data-cross-day="nav" href="${xml(site.crossDay.url)}" aria-label="Cobertura do ${xml(site.crossDay.label)}">${xml(site.crossDay.label)} ${icon('arrow')}</a>
     </nav>
     <button class="theme" type="button" aria-label="Alternar tema" hidden>${icon('moon')}${icon('sun')}</button>
   </div></header>`;
@@ -59,6 +59,9 @@ function header(site) {
 
 function footer(site) {
   return `<footer class="footer"><div class="wrap">
+    <a class="cross-day-cta" data-cross-day="end" href="${xml(site.crossDay.url)}"><div>
+      <p class="eyebrow">${xml(site.crossDay.label)} · ${xml(site.crossDay.date)}</p>
+      <h2>${xml(site.crossDay.title)}</h2><p>${xml(site.crossDay.description)}</p></div>${icon('arrow')}</a>
     <div class="footer-grid"><div class="footer-title"><a href="/">${xml(site.title)}</a><p>III Encontro Nacional do CIAP/UFG</p></div>
     ${site.institutions.map(group => `<div class="footer-group"><a class="footer-name" href="${xml(group.url)}" ${external}>${xml(group.name)} ${icon('external')}</a>${links(group)}</div>`).join('')}
     <div class="footer-group"><p class="footer-name">${xml(site.creator.name)}</p><p>Captação, edição e desenvolvimento</p>${links(site.creator)}<a class="music-credit" href="${xml(site.music.url)}" ${external}>${xml(site.music.title)} ${icon('external')}</a></div></div>
@@ -161,7 +164,8 @@ export function home(site, catalog) {
     <div class="hero-text"><div class="hero-lead"><p class="eyebrow hero-kicker">${xml(site.focus)}</p><h1 id="hero-title">${site.headline.map(line => `<span>${xml(line)}</span>`).join(' ')}</h1></div>
     <div class="hero-summary"><div class="hero-details"><span>${icon('calendar')}<time datetime="${xml(site.heroDateIso)}">${xml(site.heroDate)}</time></span><span>${icon('place')}${xml(site.heroPlace)}</span></div>
     <p class="hero-story">${xml(site.heroStory)}</p>
-    <div class="actions"><a class="btn btn-primary" href="#videos">Assistir aos vídeos ${icon('arrow')}</a><a class="btn btn-outline" href="#fotos">Ver fotos</a></div></div></div>
+    <div class="actions"><a class="btn btn-primary" href="#videos">Assistir aos vídeos ${icon('arrow')}</a><a class="btn btn-outline" href="#fotos">Ver fotos</a></div>
+    <a class="hero-cross-day" data-cross-day="top" href="${xml(site.crossDay.url)}">Veja a cobertura do ${xml(site.crossDay.label)} ${icon('arrow')}</a></div></div>
     <figure class="hero-cover"><img src="/assets/capa.webp" srcset="/assets/capa-mobile.webp 850w, /assets/capa.webp 1800w" sizes="92vw" width="1800" height="734" alt="${xml(catalog.cover.alt)}" fetchpriority="high"><figcaption>${xml(catalog.cover.title)} <span>Foto de ${xml(catalog.cover.credit)}</span></figcaption></figure>
   </section>
   <section class="films-section wrap" id="videos" aria-labelledby="film-title">

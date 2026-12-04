@@ -19,8 +19,14 @@
     "ciapDark": "/assets/marcas/ciap-branca.svg",
     "ufgDark": "/assets/marcas/ufg-branca.png"
   },
+  "crossDay": {
+    "label": "Dia 1",
+    "date": "1º de dezembro de 2026",
+    "title": "Planejamento e encontro da equipe",
+    "description": "Confira o planejamento estratégico, a apresentação dos projetos e a cerimônia com a Reitoria da UFG.",
+    "url": "https://ciap-3-anos-dia1-2026.vercel.app/"
+  },
   "related": [
-    { "title": "3 Anos do CIAP · Dia 1", "date": "1º de dezembro de 2026", "description": "Planejamento, apresentação das frentes do Centro e encontro com a equipe.", "url": "https://ciap-3-anos-dia1-2026.vercel.app/" },
     { "title": "3º Prêmio de Inovação", "date": "24 de novembro de 2026", "description": "A conquista do ChatPP, que representou a UFG no Prêmio de Inovação do Setor Público de Goiás.", "url": "https://premio-inovacao-ciap-2026.vercel.app/" }
   ],
   "institutions": [
