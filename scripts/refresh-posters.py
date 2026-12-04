@@ -31,6 +31,7 @@ def still(source, id, size):
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument('source', type=Path)
+    parser.add_argument('--video', action='append', default=[])
     args = parser.parse_args()
     catalog_path = ROOT / 'catalogo.json'
     catalog = json.loads(catalog_path.read_text(encoding='utf-8'))
@@ -40,8 +41,14 @@ def main():
     fonts = Path(os.environ.get('WINDIR', 'C:/Windows')) / 'Fonts'
     bold = os.environ.get('OG_FONT_BOLD', str(fonts / 'arialbd.ttf'))
     regular = os.environ.get('OG_FONT_REGULAR', str(fonts / 'arial.ttf'))
+    requested = set(args.video)
+    videos = [(index, video) for index, video in enumerate(catalog['videos'])
+              if not requested or video['id'] in requested]
+    unknown = requested - {video['id'] for _, video in videos}
+    if unknown:
+        parser.error(f'Vídeos desconhecidos: {", ".join(sorted(unknown))}.')
     posters = {}
-    for video in catalog['videos']:
+    for _, video in videos:
         for format, (_, size) in FORMATS.items():
             for caption in CAPTIONS:
                 key = f'{video["id"]}-{format}-{caption}'
@@ -49,9 +56,9 @@ def main():
 
     with tempfile.TemporaryDirectory(prefix='CIAP-posters-') as staging:
         draft = Path(staging)
-        for index, video in enumerate(catalog['videos']):
+        for index, video in videos:
             identifier = video['id']
-            revision = hashlib.sha256()
+            revision = hashlib.sha256(f'{video["title"]}\x00{video["category"]}'.encode('utf-8'))
             for format, (label, _) in FORMATS.items():
                 for caption, caption_label in CAPTIONS.items():
                     image = posters[f'{identifier}-{format}-{caption}']
@@ -70,7 +77,7 @@ def main():
         for source in draft.glob('*.jpg'):
             shutil.copyfile(source, ROOT / 'assets' / 'social' / source.name)
     catalog_path.write_text(json.dumps(catalog, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
-    print(f'{len(posters)} WebP revisados e 108 cartões dos vídeos atualizados.')
+    print(f'{len(posters)} WebP revisados e {len(videos) * 9} cartões dos vídeos atualizados.')
 
 
 if __name__ == '__main__':

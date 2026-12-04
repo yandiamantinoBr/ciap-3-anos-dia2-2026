@@ -1,57 +1,56 @@
 1
-00:00:02,753 --> 00:00:05,565
+00:00:02,753 --> 00:00:05,610
 Isso aqui no Piauí, a gente
 tem um orçamento participativo.
 
 2
-00:00:05,610 --> 00:00:07,776
+00:00:05,610 --> 00:00:07,821
 Então, o governador
 disponibiliza um recurso
 
 3
-00:00:07,821 --> 00:00:11,176
+00:00:07,821 --> 00:00:10,929
 na lei orçamentária
 e a sociedade civil organizada
 
 4
-00:00:11,221 --> 00:00:13,596
+00:00:10,929 --> 00:00:13,263
 lança propósitos em uma
 determinada ferramenta.
 
 5
-00:00:13,641 --> 00:00:16,196
-Então, assim,
-eu quero calçamento,
+00:00:13,263 --> 00:00:15,031
+Eu quero calçamento,
 
 6
-00:00:16,241 --> 00:00:18,636
+00:00:15,031 --> 00:00:17,471
 quero a biblioteca,
 eu quero uma praça.
 
 7
-00:00:18,681 --> 00:00:21,456
+00:00:17,471 --> 00:00:20,270
 E isso vai à
 votação no WhatsApp.
 
 8
-00:00:21,501 --> 00:00:24,116
+00:00:20,270 --> 00:00:22,701
 Para nós, o que é importante?
 
 9
-00:00:24,161 --> 00:00:26,676
-O povo decidir, por um lado,
+00:00:22,701 --> 00:00:24,524
+O povo decidir,
 
 10
-00:00:26,721 --> 00:00:29,916
+00:00:24,524 --> 00:00:26,958
 e eu saber qual é
 a demanda do povo.
 
 11
-00:00:29,961 --> 00:00:32,096
+00:00:26,958 --> 00:00:28,721
 Então, é isso
 fundamental para nós
 
 12
-00:00:32,141 --> 00:00:34,122
+00:00:28,721 --> 00:00:30,702
 do ponto de vista
 de política pública.

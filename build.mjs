@@ -5,7 +5,7 @@ import path from 'node:path';
 import { Readable } from 'node:stream';
 import { pipeline } from 'node:stream/promises';
 import { fileURLToPath } from 'node:url';
-import { captions, formats, variants, videoRoute } from './media-contract.mjs';
+import { captions, formats, variants, videoReleaseUrl, videoRoute } from './media-contract.mjs';
 import { home, notFound, photograph, photoRoute, videoPage } from './templates.mjs';
 
 const root = fileURLToPath(new URL('./', import.meta.url));
@@ -55,7 +55,7 @@ async function sync(asset) {
     try {
       if (local) await cp(path.join(local, asset.file), temp);
       else {
-        const url = `${site.repository}/releases/download/${site.releaseTag}/${asset.file}`;
+        const url = videoReleaseUrl(site, asset.file);
         const response = await fetch(url, { signal: AbortSignal.timeout(150_000), headers: { 'User-Agent': 'CIAP-Dia2-Galeria-Build' } });
         if (!response.ok) throw new Error(`HTTP ${response.status}`);
         await pipeline(Readable.fromWeb(response.body), createWriteStream(temp));

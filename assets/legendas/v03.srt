@@ -1,97 +1,80 @@
 1
-00:00:02,800 --> 00:00:04,233
+00:00:02,800 --> 00:00:04,278
 Então, hoje a gente está vendo
 
 2
-00:00:04,278 --> 00:00:06,080
+00:00:04,278 --> 00:00:06,125
 o advento
 da inteligência artificial
 
 3
-00:00:06,125 --> 00:00:09,055
+00:00:06,125 --> 00:00:09,100
 e ela impactando em todas
 as áreas do conhecimento.
 
 4
-00:00:09,100 --> 00:00:11,855
+00:00:09,100 --> 00:00:11,900
 E daí, onde a gente
 defende cada vez mais
 
 5
-00:00:11,900 --> 00:00:15,655
+00:00:11,900 --> 00:00:15,700
 o modelo de soberania
 digital dos estados,
 
 6
-00:00:15,700 --> 00:00:18,255
+00:00:15,700 --> 00:00:18,300
 como nós do Piauí
 estamos tentando avançar,
 
 7
-00:00:18,300 --> 00:00:21,335
+00:00:18,300 --> 00:00:21,380
 e o Brasil também está
 indo nesse mesmo caminho.
 
 8
-00:00:21,380 --> 00:00:23,635
+00:00:21,380 --> 00:00:23,680
 O Plano Brasileiro
 de Inteligência Artificial
 
 9
-00:00:23,680 --> 00:00:27,475
+00:00:23,680 --> 00:00:27,520
 traz esta linha de nos
 tornarmos mais autônomos
 
 10
-00:00:27,520 --> 00:00:29,515
+00:00:27,520 --> 00:00:29,560
 do ponto de vista
 das tecnologias
 
 11
-00:00:29,560 --> 00:00:31,475
+00:00:29,560 --> 00:00:31,531
 relacionadas à
 inteligência artificial.
 
 12
-00:00:31,520 --> 00:00:34,075
-Então, é sempre aquela máxima
-
-13
-00:00:34,120 --> 00:00:35,815
-que a gente fala de professor.
-
-14
-00:00:35,860 --> 00:00:37,895
+00:00:31,531 --> 00:00:33,977
 Você quer ficar
 sempre consumindo
 
-15
-00:00:37,940 --> 00:00:39,975
+13
+00:00:33,977 --> 00:00:36,078
 ou você também quer produzir?
 
-16
-00:00:40,020 --> 00:00:42,355
-Então, é esse o debate
-que nós estamos trazendo
-
-17
-00:00:42,400 --> 00:00:43,635
-para o Brasil.
-
-18
-00:00:43,680 --> 00:00:46,775
+14
+00:00:36,078 --> 00:00:39,187
 O Brasil necessariamente
 precisa ter políticas
 
-19
-00:00:46,820 --> 00:00:49,775
+15
+00:00:39,187 --> 00:00:42,187
 para que possamos
 ser produtores
 
-20
-00:00:49,820 --> 00:00:51,172
+16
+00:00:42,187 --> 00:00:43,585
 cada vez mais de tecnologia
 
-21
-00:00:51,217 --> 00:00:52,849
+17
+00:00:43,585 --> 00:00:45,217
 e não meramente consumidores.

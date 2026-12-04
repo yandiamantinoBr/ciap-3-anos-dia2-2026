@@ -1,93 +1,82 @@
 1
-00:00:02,965 --> 00:00:06,140
+00:00:02,965 --> 00:00:06,185
 Você pode criar também grande
 prejuízo para as pessoas,
 
 2
-00:00:06,185 --> 00:00:09,160
+00:00:06,185 --> 00:00:09,205
 e prejuízo, inclusive,
 para os grandes princípios
 
 3
-00:00:09,205 --> 00:00:12,120
+00:00:09,205 --> 00:00:12,165
 que a gente está lutando
 para consolidar e perpetuar,
 
 4
-00:00:12,165 --> 00:00:14,260
+00:00:12,165 --> 00:00:14,305
 que são os princípios
 de democracia,
 
 5
-00:00:14,305 --> 00:00:17,100
+00:00:14,305 --> 00:00:17,145
 de representatividade,
 de participação,
 
 6
-00:00:17,145 --> 00:00:20,120
+00:00:17,145 --> 00:00:20,606
 de igualdade, sentimentos
 republicanos, enfim.
 
 7
-00:00:20,165 --> 00:00:23,980
-Então, acho que a gente não
-pode tirar isso da cabeça
-
-8
-00:00:24,025 --> 00:00:27,062
-quando pensa, de fato, nas
-potencialidades da tecnologia.
-
-9
-00:00:27,107 --> 00:00:29,080
-Essa é a minha…
+00:00:20,606 --> 00:00:21,701
 Queria saber a opinião
 
-10
-00:00:29,125 --> 00:00:32,496
+8
+00:00:21,701 --> 00:00:25,072
 de quem está insider
 no problema. Obrigado.
 
-11
-00:00:33,784 --> 00:00:36,859
+9
+00:00:25,400 --> 00:00:28,445
 Acho que são várias diretrizes.
 
-12
-00:00:36,904 --> 00:00:39,739
+10
+00:00:28,445 --> 00:00:30,941
 Tem a questão de entender
 mesmo as tecnologias,
 
-13
-00:00:39,784 --> 00:00:42,399
+11
+00:00:30,941 --> 00:00:33,601
 por exemplo, com o Centro
 de Transparência Algorítmica.
 
-14
-00:00:42,444 --> 00:00:45,059
+12
+00:00:33,601 --> 00:00:36,261
 Tem a questão
 de regular a tecnologia.
 
-15
-00:00:45,104 --> 00:00:47,879
+13
+00:00:36,261 --> 00:00:38,873
 Tem a questão
 de punitivo também.
 
-16
-00:00:47,924 --> 00:00:49,659
+14
+00:00:38,873 --> 00:00:40,653
 Não só a gente
 falou de corrupção,
 
-17
-00:00:49,704 --> 00:00:53,259
+15
+00:00:40,653 --> 00:00:44,253
 mas também punir quem está
 utilizando de forma inadequada.
 
-18
-00:00:53,304 --> 00:00:56,979
+16
+00:00:44,253 --> 00:00:47,973
 Então, eu acho que são
 várias formas de atuação
 
-19
-00:00:57,024 --> 00:01:00,774
+17
+00:00:47,973 --> 00:00:51,723
 para a gente diminuir
 os riscos, que são enormes.

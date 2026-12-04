@@ -440,6 +440,15 @@ button {
 .section-heading .eyebrow {
   margin-bottom: 7px;
 }
+.event-context {
+  max-width: 72ch;
+  margin: 1.5rem 0 0;
+  color: var(--muted);
+}
+.event-context a {
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
+}
 .films-section {
   padding-block: clamp(37px, 5.8vw, 78px) clamp(60px, 8vw, 116px);
   border-top: 1px solid var(--line);
@@ -917,6 +926,17 @@ button {
   height: auto;
   max-height: 610px;
   aspect-ratio: 9/16;
+}
+.fullscreen-tip {
+  display: none;
+  margin-top: 8px;
+  color: var(--muted);
+  font-size: 0.78rem;
+}
+@media (max-width: 700px), (any-pointer: coarse) and (max-height: 700px) {
+  .player:not(.player-vertical) + .fullscreen-tip {
+    display: block;
+  }
 }
 .player-status:not(:empty) {
   margin-top: 8px;

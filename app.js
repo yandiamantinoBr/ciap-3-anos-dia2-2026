@@ -198,6 +198,19 @@
     let preparedFile;
     let pending;
     let pendingPlayback;
+    const formatPreferenceKey = 'ciap-dia2-formato-de-video';
+
+    function getInitialVariant() {
+      if (!state.baseRoute) return current;
+      const mobile = matchMedia('(max-width: 700px)').matches ||
+        (navigator.maxTouchPoints > 0 && Math.min(screen.width, screen.height) <= 700);
+      let preferred;
+      try { preferred = localStorage.getItem(formatPreferenceKey); } catch {}
+      const format = ['16x9', '9x16'].includes(preferred) ? preferred : mobile ? '9x16' : current.format;
+      return findVariant(current, 'format', format);
+    }
+
+    const initialVariant = getInitialVariant();
     const sharing = shareLink(options, () => ({ title: state.title, url: new URL(current.route, state.origin).href }));
 
     function updateFileSupport() {
@@ -268,10 +281,13 @@
       const button = event.target.closest('[data-option-kind]');
       if (!button || !intercept(event)) return;
       event.preventDefault();
-      const next = findVariant(current, button.dataset.optionKind, button.dataset.optionValue);
-      configure(next, true);
+      const { optionKind, optionValue } = button.dataset;
+      if (optionKind === 'format') {
+        try { localStorage.setItem(formatPreferenceKey, optionValue); } catch {}
+      }
+      configure(findVariant(current, optionKind, optionValue), true);
     });
-    addEventListener('popstate', () => configure(state.variants.find(variant => variant.route === location.pathname) || state.current, false));
+    addEventListener('popstate', () => configure(state.variants.find(variant => variant.route === location.pathname) || initialVariant, false));
     video.addEventListener('loadedmetadata', () => {
       if (!pendingPlayback || pendingPlayback.source !== video.currentSrc) return;
       const { time, resume } = pendingPlayback;
@@ -280,7 +296,8 @@
       if (resume) video.play().catch(() => {});
     });
     video.addEventListener('error', () => { playerStatus.textContent = 'Falha ao carregar o vídeo. Tente outra versão ou baixe o MP4.'; });
-    updateFileSupport();
+    if (initialVariant !== current) configure(initialVariant, false);
+    else updateFileSupport();
 
     fileShare.addEventListener('click', async () => {
       if (preparedFile) {

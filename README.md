@@ -15,9 +15,24 @@ O catálogo público e as imagens são preparados por `node scripts/prepare.mjs`
 1. Atualize a ficha do vídeo ou da foto no catálogo editorial de origem. Mantenha os IDs das peças existentes para preservar os endereços compartilhados.
 2. Gere os arquivos públicos com `node scripts/prepare.mjs`. Rode `node build.mjs` com `MEDIA_SOURCE_DIR` apontando para os MP4s locais e confira o site completo. `BUILD_OUTPUT_DIR` permite escolher outra pasta de saída local.
 3. Revise o diff do código, de `catalogo.json` e de `assets/`. Confirme no navegador o player, a galeria e as opções alteradas antes de enviar o commit.
-4. Para substituir arquivos de mídia públicos, prepare uma nova release em rascunho e atualize `releaseTag` em `site.json`. Envie os arquivos da edição completa e compare o inventário antes de publicar a nova release.
+4. Para substituir MP4s e legendas, prepare uma edição de vídeo separada como descrito abaixo. Use `releaseTag` para a edição que contém as fotos e os ZIPs.
 
 Para atualizar somente os pôsteres dos vídeos e os cartões Open Graph, passe o diretório com os 48 WebP aprovados a `python scripts/refresh-posters.py <diretório>`. Use o padrão `v01-16x9-com-legendas.webp`, com 1280 × 720 na horizontal e 720 × 1280 na vertical. O catálogo registra uma revisão dos pôsteres para atualizar os endereços de imagem em cache. A release de MP4s e fotos continua válida para esse tipo de mudança.
+
+## Revisar somente vídeos e legendas
+
+`releaseTag` identifica a edição de fotografia. `videoReleaseTag` aponta para a edição dos MP4s e legendas, mantendo estáveis os endereços do acervo fotográfico e das páginas de vídeo.
+
+Defina `MEDIA_SOURCE_DIR` para o diretório com os 96 MP4s e os 24 marcadores de orientação em JSON. Defina `CAPTION_SOURCE_DIR` para os 24 arquivos VTT e SRT, `VIDEO_EDITORIAL` para o catálogo editorial e, se precisar, `SITE_MEDIA_STAGING` para a pasta local dos inventários.
+
+```powershell
+node scripts/prepare.mjs --videos-only
+node build.mjs
+python scripts/edition.py videos --tag dia2-2026-v2 --video-dir $env:MEDIA_SOURCE_DIR --caption-dir $env:CAPTION_SOURCE_DIR
+python scripts/edition.py verify --tag dia2-2026-v2 --inventory <caminho-do-inventario>
+```
+
+A preparação calcula a duração de cada peça pelo MP4 e confere as oito versões entre si. Para validar um corte a 23,976 quadros por segundo contra a montagem, defina `VIDEO_TIMELINE_DIR` para a pasta dos JSON por peça com `id` e `n` (número de quadros). Peças sem JSON nessa pasta usam a duração do catálogo editorial. Confira as legendas depois de cortes de fala. O script exige que os tempos dos VTT e SRT caibam no novo vídeo e que o tamanho e o SHA-256 de cada MP4 confiram com o marcador da orientação. Os registros de fotos, a capa e os ZIPs são preservados. A verificação compara os 120 arquivos da edição audiovisual. Use os marcadores finalizados dentro da pasta de mídia revisada para os envios incrementais ao rascunho.
 
 ## Distribuição
 

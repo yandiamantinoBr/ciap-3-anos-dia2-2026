@@ -1,4 +1,4 @@
-import { byteLabel, captions, durationLabel, formats, qualities, socialImage, variants, videoFile, videoRoute } from './media-contract.mjs';
+import { byteLabel, captions, durationLabel, formats, qualities, socialImage, variants, versionedVideoAsset, videoFile, videoReleaseUrl, videoRoute } from './media-contract.mjs';
 
 const iconPaths = {
   arrow: '<path d="M4 12h15m-6-6 6 6-6 6"/>',
@@ -22,7 +22,7 @@ const xml = value => String(value ?? '').replace(/[&<>"']/g, character => ({ '&'
 const json = value => JSON.stringify(value).replaceAll('<', '\\u003c');
 const absolute = (site, local) => new URL(local, site.origin).href;
 const releaseUrl = (site, name) => `${site.repository}/releases/download/${site.releaseTag}/${encodeURIComponent(name)}`;
-const captionPath = (video, extension) => `/assets/legendas/${video.id}.${extension}`;
+const captionPath = (site, video, extension) => versionedVideoAsset(site, `/assets/legendas/${video.id}.${extension}`);
 const revised = (src, video) => video.posterRevision ? `${src}?v=${video.posterRevision}` : src;
 const posterPath = (video, variant) => revised(`/assets/filmes/${video.id}-${variant.format}-${variant.caption}.webp`, video);
 const socialPath = (video, variant) => revised(variant ? socialImage(video.id, variant) : `/assets/social/${video.id}.jpg`, video);
@@ -172,6 +172,7 @@ export function home(site, catalog) {
     <div class="section-heading"><div><p class="eyebrow">${catalog.videos.length} vídeos da cobertura</p><h2 class="section-title" id="film-title">Em vídeo</h2></div><p>${xml(site.videoIntro)}</p></div>
     ${filter(filmCategories, 'film')}<p class="sr-only" data-results="film" role="status"></p>
     <div class="film-grid">${filmCard(featured, true)}${catalog.videos.slice(1).map(video => filmCard(video)).join('')}</div>
+    <p class="event-context">${xml(site.eventContext.text)} <a href="${xml(site.eventContext.url)}" ${external}>Leia o relato do CIAP.</a></p>
   </section>
   <section class="photos-section" id="fotos" aria-labelledby="photo-title"><div class="wrap">
     <div class="section-heading"><div><p class="eyebrow">${catalog.photos.length} fotos selecionadas</p><h2 class="section-title" id="photo-title">Em imagens</h2></div><p>${xml(site.photosIntro)}</p></div>
@@ -190,10 +191,10 @@ function variantState(site, video, variant) {
   const selected = video.variants[file];
   const lightFile = videoFile(video.id, { ...variant, quality: 'leve' });
   const light = video.variants[lightFile];
-  const download = variant.quality === 'leve' ? `/media/${file}` : releaseUrl(site, file);
+  const download = variant.quality === 'leve' ? versionedVideoAsset(site, `/media/${file}`) : videoReleaseUrl(site, file);
   return { ...variant, route: videoRoute(video, variant), file, download, bytes: selected.bytes,
     width: selected.width, height: selected.height, bytesLabel: byteLabel(selected.bytes),
-    play: `/media/${lightFile}`, lightFile, lightBytes: light.bytes, poster: posterPath(video, variant),
+    play: versionedVideoAsset(site, `/media/${lightFile}`), lightFile, lightBytes: light.bytes, poster: posterPath(video, variant),
     description: `${formats[variant.format].label} ${formats[variant.format].ratio} · ${qualities[variant.quality].label} · ${captions[variant.caption].detail}` };
 }
 
@@ -216,7 +217,7 @@ export function videoPage(site, catalog, video, variant) {
   const next = [...catalog.videos.slice(selectedIndex + 1), ...catalog.videos.slice(0, selectedIndex)].slice(0, 3);
   const all = variants.map(value => variantState(site, video, value));
   const alternate = all.find(item => item.format === current.format && item.caption === current.caption && item.quality !== current.quality);
-  const track = current.caption === 'sem-legendas' ? `<track kind="captions" src="${captionPath(video, 'vtt')}" srclang="pt-BR" label="Português (Brasil)">` : '';
+  const track = current.caption === 'sem-legendas' ? `<track kind="captions" src="${captionPath(site, video, 'vtt')}" srclang="pt-BR" label="Português (Brasil)">` : '';
   const credits = video.credit ? `<p class="video-credits">${xml(video.credit)}</p>` : '';
   const body = `<div class="wrap page-body">
     <nav class="breadcrumb" aria-label="Caminho da página"><a href="/">Início</a><span aria-hidden="true">/</span><a href="/#videos">Vídeos</a></nav>
@@ -224,12 +225,12 @@ export function videoPage(site, catalog, video, variant) {
     <div class="watch-grid">
       <div class="player-column"><div class="player ${current.format === '9x16' ? 'player-vertical' : ''}" data-player>
         <video controls playsinline preload="metadata" poster="${current.poster}" aria-label="${xml(video.title)}" src="${current.play}">${track}</video>
-      </div><p class="player-status" data-player-status role="status"></p></div>
+      </div><p class="fullscreen-tip">Use a tela cheia para ler melhor as cartelas.</p><p class="player-status" data-player-status role="status"></p></div>
       <section class="video-options" aria-labelledby="options-title"><h2 id="options-title">Versões do vídeo</h2>${choices(video, current)}
         <p class="variant-description" data-variant-description>${xml(current.description)}</p>
         <a class="btn btn-primary download-video" data-video-download href="${xml(current.download)}" download="${xml(current.file)}">${icon('download')} <span>Baixar MP4 · ${current.bytesLabel}</span></a>
         <a class="alternate-download" data-alternate-download href="${xml(alternate.download)}" download="${xml(alternate.file)}">${icon('download')} <span>${alternate.quality === 'hd' ? 'Baixar Full HD' : 'Baixar leve para WhatsApp'} · ${alternate.bytesLabel}</span></a>
-        <div class="subtitle-links"><p>Arquivos de legenda</p><a href="${captionPath(video, 'vtt')}" download>WebVTT</a><a href="${captionPath(video, 'srt')}" download>SRT</a></div>
+        <div class="subtitle-links"><p>Arquivos de legenda</p><a href="${captionPath(site, video, 'vtt')}" download>WebVTT</a><a href="${captionPath(site, video, 'srt')}" download>SRT</a></div>
         <h2 class="share-heading">Compartilhar</h2>${shareActions(site, video, current.route, { file: true })}
       </section>
     </div>
@@ -241,7 +242,7 @@ export function videoPage(site, catalog, video, variant) {
     width: current.width, height: current.height, seconds: video.duration, inLanguage: 'pt-BR' };
   return page(site, { title, description, route, art: socialPath(video, variant),
     artAlt: `${video.title} · ${site.focus}${variant ? ` · ${current.description}` : ''}`, ogType: 'video.other', structured }, body,
-  { page: 'video', title: video.title, origin: site.origin, current, track: captionPath(video, 'vtt'), variants: all });
+  { page: 'video', title: video.title, origin: site.origin, baseRoute: !variant, current, track: captionPath(site, video, 'vtt'), variants: all });
 }
 
 export function photograph(site, catalog, photo) {

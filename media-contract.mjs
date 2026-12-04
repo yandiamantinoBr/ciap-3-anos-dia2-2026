@@ -39,6 +39,18 @@ export function socialImage(id, variant) {
   return `/assets/social/${videoFile(id, variant).replace(/\.mp4$/, '.jpg')}`;
 }
 
+export function videoReleaseTag(site) {
+  return site.videoReleaseTag || site.releaseTag;
+}
+
+export function videoReleaseUrl(site, file) {
+  return `${site.repository}/releases/download/${encodeURIComponent(videoReleaseTag(site))}/${encodeURIComponent(file)}`;
+}
+
+export function versionedVideoAsset(site, url) {
+  return videoReleaseTag(site) === site.releaseTag ? url : `${url}?v=${encodeURIComponent(videoReleaseTag(site))}`;
+}
+
 export function byteLabel(bytes) {
   const units = bytes < 1_000_000 ? [1_000, 'KB'] : bytes < 1_000_000_000 ? [1_000_000, 'MB'] : [1_000_000_000, 'GB'];
   return `${new Intl.NumberFormat('pt-BR', { maximumFractionDigits: units[1] === 'GB' ? 1 : 0 }).format(bytes / units[0])} ${units[1]}`;

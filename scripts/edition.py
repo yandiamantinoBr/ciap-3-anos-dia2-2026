@@ -2,6 +2,7 @@
 
 import argparse
 import concurrent.futures
+from functools import partial
 import hashlib
 import json
 import re
@@ -14,7 +15,8 @@ ROOT = Path(__file__).resolve().parents[1]
 WORKSPACE = ROOT.parent
 SITE = json.loads((ROOT / 'site.json').read_text(encoding='utf-8'))
 REPO = SITE['repository'].removeprefix('https://github.com/')
-TAG = SITE['releaseTag']
+PHOTO_TAG = SITE['releaseTag']
+VIDEO_TAG = SITE.get('videoReleaseTag', PHOTO_TAG)
 STAGING = WORKSPACE / '03_SITE_MIDIA' / 'preparo'
 ZIPS = ('fotos-dia-2-alta.zip', 'destaques-dia-2-alta.zip', 'fotos-dia-2-social.zip')
 
@@ -65,26 +67,35 @@ def photos(include_zips, only_zips):
     return result
 
 
-def videos(skip):
-    directory = WORKSPACE / '02_VIDEO' / '05_exports' / 'midia'
+def videos(directory, skip, skipped_orientations):
     result = []
-    for marker in sorted(directory.glob('v[01][0-9]-*x*.json')):
-        if marker.stem.split('-', 1)[0] in skip:
+    for marker in sorted(directory.glob('v*-*.json')):
+        if not re.fullmatch(r'v(?:0[1-9]|1[0-2])-(?:16x9|9x16)\.json', marker.name):
+            continue
+        identifier, format = marker.stem.split('-', 1)
+        if identifier in skip or marker.stem in skipped_orientations:
             continue
         group = json.loads(marker.read_text(encoding='utf-8-sig'))
-        if 'arquivos' not in group or len(group['arquivos']) != 4:
+        records = group.get('arquivos', [])
+        expected = {f'{marker.stem}-{quality}-{caption}-legendas.mp4'
+                    for quality in ('hd', 'leve') for caption in ('com', 'sem')}
+        if (group.get('id') != identifier or group.get('formato') != format or len(records) != 4
+                or {item['nome'] for item in records} != expected):
             raise ValueError(f'Marcador de renderização inválido: {marker.name}')
-        for file in group['arquivos']:
-            name = file['nome']
-            if not re.fullmatch(r'v(?:0[1-9]|1[0-2])-(?:16x9|9x16)-(?:leve|hd)-(?:com|sem)-legendas\.mp4', name):
-                raise ValueError(f'Nome de MP4 inválido: {name}')
-            result.append(entry(directory / name, file))
+        result.extend(entry(directory / item['nome'], item) for item in records)
     return result
 
 
-def get_release():
+def subtitles(directory, skip):
+    identifiers = (f'v{number:02d}' for number in range(1, 13))
+    return [entry(directory / f'{identifier}.{suffix}')
+            for identifier in identifiers if identifier not in skip
+            for suffix in ('srt', 'vtt')]
+
+
+def get_release(tag):
     releases = json.loads(gh('api', '--paginate', '--slurp', f'repos/{REPO}/releases?per_page=100'))
-    return next(release for page in releases for release in page if release['tag_name'] == TAG)
+    return next(release for page in releases for release in page if release['tag_name'] == tag)
 
 
 def get_assets(release):
@@ -97,13 +108,13 @@ def matches(remote, local):
             and remote.get('digest') == f'sha256:{local["sha256"]}')
 
 
-def upload(batch):
+def upload(batch, tag):
     for item in batch:
-        if item['file'].endswith('.mp4') and sha(Path(item['local'])) != item['sha256']:
+        if item['file'].endswith(('.mp4', '.srt', '.vtt')) and sha(Path(item['local'])) != item['sha256']:
             raise ValueError(f'O SHA-256 diverge do marcador por orientação: {item["file"]}')
     for attempt in range(3):
         try:
-            gh('release', 'upload', TAG, '--repo', REPO, '--clobber', *(asset['local'] for asset in batch))
+            gh('release', 'upload', tag, '--repo', REPO, '--clobber', *(asset['local'] for asset in batch))
             print('Enviados ' + ' '.join(asset['file'] for asset in batch), flush=True)
             return
         except RuntimeError:
@@ -119,11 +130,20 @@ def main():
     zip_options.add_argument('--without-zips', action='store_true')
     zip_options.add_argument('--only-zips', action='store_true')
     parser.add_argument('--skip-video', action='append', default=[])
+    parser.add_argument('--skip-orientation', action='append', default=[])
+    parser.add_argument('--tag', choices=sorted({PHOTO_TAG, VIDEO_TAG}))
+    parser.add_argument('--video-dir', type=Path, default=WORKSPACE / '02_VIDEO' / '05_exports' / 'midia')
+    parser.add_argument('--caption-dir', type=Path)
+    parser.add_argument('--inventory', type=Path)
     args = parser.parse_args()
-    release = get_release()
+    tag = args.tag or (PHOTO_TAG if args.mode == 'photos' else VIDEO_TAG)
+    if args.mode == 'photos' and tag != PHOTO_TAG:
+        parser.error('As fotos pertencem à edição original.')
+    release = get_release(tag)
     remote = get_assets(release)
     if args.mode == 'verify':
-        source = WORKSPACE / '03_SITE_MIDIA' / 'release-assets.json'
+        name = 'release-assets.json' if tag == PHOTO_TAG else f'release-assets-{tag}.json'
+        source = args.inventory or WORKSPACE / '03_SITE_MIDIA' / name
         local = json.loads(source.read_text(encoding='utf-8'))
         expected = {item['file']: item for item in local}
         missing = sorted(set(expected) - set(remote))
@@ -136,12 +156,18 @@ def main():
 
     if not release['draft']:
         raise RuntimeError('O envio desta automação exige release em rascunho.')
-    local = photos(not args.without_zips, args.only_zips) if args.mode == 'photos' else videos(set(args.skip_video))
+    if args.mode == 'photos':
+        local = photos(not args.without_zips, args.only_zips)
+    else:
+        skipped = set(args.skip_video)
+        local = videos(args.video_dir.resolve(), skipped, set(args.skip_orientation))
+        if args.caption_dir:
+            local.extend(subtitles(args.caption_dir.resolve(), skipped))
     pending = [item for item in local if not matches(remote.get(item['file'], {}), item)]
     if pending:
         batches = [pending[index:index + 4] for index in range(0, len(pending), 4)]
         with concurrent.futures.ThreadPoolExecutor(max_workers=3) as pool:
-            list(pool.map(upload, batches))
+            list(pool.map(partial(upload, tag=tag), batches))
         remote = get_assets(release)
     failed = [item['file'] for item in local if not matches(remote.get(item['file'], {}), item)]
     if failed:

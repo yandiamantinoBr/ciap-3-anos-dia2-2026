@@ -2,6 +2,7 @@
   "origin": "https://ciap-3-anos-dia2-2026.vercel.app",
   "repository": "https://github.com/yandiamantinoBr/ciap-3-anos-dia2-2026",
   "releaseTag": "dia2-2026-v1",
+  "videoReleaseTag": "dia2-2026-v2",
   "title": "3 Anos do CIAP · Dia 2",
   "headline": ["3 anos", "do CIAP"],
   "focus": "III Encontro Nacional · Dia 2",
@@ -13,6 +14,10 @@
   "heroPlace": "Colabora+ · Goiânia, GO",
   "photosIntro": "Da abertura às mesas de debate, veja a seleção fotográfica e baixe os registros em alta resolução.",
   "videoIntro": "Assista às peças da cobertura. Cada vídeo pode ser baixado na horizontal ou na vertical, com ou sem legendas gravadas na imagem.",
+  "eventContext": {
+    "text": "No painel sobre usos da inteligência artificial em políticas públicas, Luciano Pereira da Silva, do Ministério da Igualdade Racial, apresentou a experiência de implantação do sistema de adesão e censo do Sistema Nacional de Promoção da Igualdade Racial (Sinapir).",
+    "url": "https://ciap.org.br/noticias/iii-encontro-nacional-do-ciap-inaugura-sede-no-parque-tecnologico-da-ufg-e-debate-soberania-digital-e-inteligencia-artificial"
+  },
   "logos": {
     "ciap": "/assets/marcas/ciap-cor.svg",
     "ufg": "/assets/marcas/ufg-cor.png",
