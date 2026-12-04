@@ -4,3 +4,5 @@ node_modules/
 desktop.ini
 Thumbs.db
 .env*
+assets/.dimensions.json
+__pycache__/
