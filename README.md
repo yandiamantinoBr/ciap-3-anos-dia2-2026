@@ -17,6 +17,8 @@ O catálogo público e as imagens são preparados por `node scripts/prepare.mjs`
 3. Revise o diff do código, de `catalogo.json` e de `assets/`. Confirme no navegador o player, a galeria e as opções alteradas antes de enviar o commit.
 4. Para substituir arquivos de mídia públicos, prepare uma nova release em rascunho e atualize `releaseTag` em `site.json`. Envie os arquivos da edição completa e compare o inventário antes de publicar a nova release.
 
+Para atualizar somente os pôsteres dos vídeos e os cartões Open Graph, passe o diretório com os 48 WebP aprovados a `python scripts/refresh-posters.py <diretório>`. Use o padrão `v01-16x9-com-legendas.webp`, com 1280 × 720 na horizontal e 720 × 1280 na vertical. O catálogo registra uma revisão dos pôsteres para atualizar os endereços de imagem em cache. A release de MP4s e fotos continua válida para esse tipo de mudança.
+
 ## Distribuição
 
 `python scripts/edition.py photos` e `python scripts/edition.py videos` enviam os lotes revisados para o rascunho com a sessão local de `gh`. `python scripts/edition.py verify` compara toda a edição com o inventário do projeto, por nome, tamanho e SHA-256. A preparação local com clipes de prévia usa `--preview` nos dois comandos Node. O build de produção recusa um catálogo de prévia.

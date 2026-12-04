@@ -23,7 +23,9 @@ const json = value => JSON.stringify(value).replaceAll('<', '\\u003c');
 const absolute = (site, local) => new URL(local, site.origin).href;
 const releaseUrl = (site, name) => `${site.repository}/releases/download/${site.releaseTag}/${encodeURIComponent(name)}`;
 const captionPath = (video, extension) => `/assets/legendas/${video.id}.${extension}`;
-const posterPath = (video, variant) => `/assets/filmes/${video.id}-${variant.format}-${variant.caption}.webp`;
+const revised = (src, video) => video.posterRevision ? `${src}?v=${video.posterRevision}` : src;
+const posterPath = (video, variant) => revised(`/assets/filmes/${video.id}-${variant.format}-${variant.caption}.webp`, video);
+const socialPath = (video, variant) => revised(variant ? socialImage(video.id, variant) : `/assets/social/${video.id}.jpg`, video);
 const thumbnailPath = photo => `/assets/miniaturas/${photo.id}.webp`;
 const photoPath = photo => `/assets/galeria/${photo.id}.webp`;
 export const photoRoute = photo => `/fotos/${photo.id}/`;
@@ -230,10 +232,10 @@ export function videoPage(site, catalog, video, variant) {
     ${next.length ? `<section class="next-films" aria-labelledby="next-title"><div class="section-heading"><h2 class="section-title" id="next-title">Mais vídeos do encontro</h2><a class="btn btn-outline" href="/#videos">Ver todos ${icon('arrow')}</a></div><div class="film-grid film-related">${next.map(item => filmCard(item)).join('')}</div></section>` : ''}
   </div>`;
   const structured = { '@type': 'VideoObject', name: title, description, url: absolute(site, route),
-    thumbnailUrl: absolute(site, variant ? socialImage(video.id, variant) : `/assets/social/${video.id}.jpg`),
+    thumbnailUrl: absolute(site, socialPath(video, variant)),
     uploadDate: site.heroDateIso, duration: `PT${Math.round(video.duration)}S`, contentUrl: absolute(site, current.download),
     width: current.width, height: current.height, seconds: video.duration, inLanguage: 'pt-BR' };
-  return page(site, { title, description, route, art: variant ? socialImage(video.id, variant) : `/assets/social/${video.id}.jpg`,
+  return page(site, { title, description, route, art: socialPath(video, variant),
     artAlt: `${video.title} · ${site.focus}${variant ? ` · ${current.description}` : ''}`, ogType: 'video.other', structured }, body,
   { page: 'video', title: video.title, origin: site.origin, current, track: captionPath(video, 'vtt'), variants: all });
 }
